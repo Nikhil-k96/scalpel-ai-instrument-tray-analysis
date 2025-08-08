@@ -1,0 +1,1004 @@
+tray_id,slot_id,instrument_name,expected_instrument_name,status,inspection_timestamp,theatre,inspector_id,procedure_type,tray_rework_required,is_inconsistent,inspection_day,inspection_hour
+TRAY-041,2,clamp,scalpel,misfit,2024-12-29 04:47:00,Theatre A,INS-009,appendectomy,True,False,Sunday,4
+TRAY-003,1,forceps,forceps,fitted,2025-02-03 19:01:00,Theatre B,INS-009,cardiac bypass,False,False,Monday,19
+TRAY-015,8,dilator,dilator,fitted,2024-12-01 05:44:00,Theatre D,INS-006,hip replacement,False,False,Sunday,5
+TRAY-010,4,needle holder,needle holder,fitted,2025-01-18 03:22:00,Theatre C,INS-010,hip replacement,False,False,Saturday,3
+TRAY-003,8,tweezer,tweezer,fitted,2025-01-18 02:35:00,Theatre C,INS-010,hip replacement,False,False,Saturday,2
+TRAY-037,4,forceps,forceps,fitted,2024-12-30 09:05:00,Theatre B,INS-002,cardiac bypass,False,False,Monday,9
+TRAY-018,8,needle holder,needle holder,fitted,2025-01-15 06:42:00,Theatre C,INS-002,c-section,False,False,Wednesday,6
+TRAY-035,4,retractor,retractor,fitted,2025-01-04 20:44:00,Theatre B,INS-006,appendectomy,False,False,Saturday,20
+TRAY-015,1,needle holder,needle holder,fitted,2024-12-09 06:58:00,Theatre C,INS-004,cardiac bypass,False,False,Monday,6
+TRAY-026,8,retractor,retractor,fitted,2025-01-01 23:35:00,Theatre C,INS-010,cardiac bypass,False,False,Wednesday,23
+TRAY-038,7,needle holder,needle holder,fitted,2024-12-18 16:31:00,Theatre A,INS-001,appendectomy,False,False,Wednesday,16
+TRAY-010,3,suction tip,suction tip,fitted,2025-01-19 12:38:00,Theatre D,INS-009,hip replacement,False,False,Sunday,12
+TRAY-036,1,forceps,forceps,fitted,2025-02-07 08:49:00,Theatre C,INS-002,hip replacement,False,False,Friday,8
+TRAY-028,3,speculum,speculum,fitted,2025-01-03 16:48:00,Theatre B,INS-009,appendectomy,False,False,Friday,16
+TRAY-041,5,tweezer,tweezer,fitted,2024-12-20 11:48:00,Theatre B,INS-009,appendectomy,False,False,Friday,11
+TRAY-039,6,speculum,speculum,fitted,2025-01-16 09:15:00,Theatre A,INS-004,appendectomy,False,False,Thursday,9
+TRAY-006,8,dilator,forceps,wrong,2024-12-17 04:42:00,Theatre D,INS-009,c-section,True,False,Tuesday,4
+TRAY-039,7,,scissors,empty,2025-02-27 06:45:00,Theatre C,INS-007,hip replacement,True,False,Thursday,6
+TRAY-034,8,forceps,forceps,fitted,2024-12-09 10:01:00,Theatre B,INS-010,c-section,False,False,Monday,10
+TRAY-001,2,scalpel,scalpel,fitted,2024-12-05 10:04:00,Theatre B,INS-005,cardiac bypass,False,False,Thursday,10
+TRAY-014,9,tweezer,retractor,misfit,2025-01-01 15:51:00,Theatre D,INS-004,appendectomy,True,False,Wednesday,15
+TRAY-028,6,suction tip,suction tip,fitted,2024-12-07 21:41:00,Theatre A,INS-001,cardiac bypass,False,False,Saturday,21
+TRAY-047,6,forceps,forceps,fitted,2024-12-25 17:28:00,Theatre B,INS-007,c-section,False,False,Wednesday,17
+TRAY-018,8,,scissors,empty,2024-12-10 14:51:00,Theatre A,INS-001,appendectomy,False,False,Tuesday,14
+TRAY-049,4,retractor,retractor,fitted,2025-01-31 06:55:00,Theatre D,INS-001,c-section,False,False,Friday,6
+TRAY-025,1,suction tip,suction tip,fitted,2025-01-28 09:27:00,Theatre D,INS-003,c-section,False,False,Tuesday,9
+TRAY-019,4,scalpel,scalpel,fitted,2025-02-08 01:47:00,Theatre C,INS-001,appendectomy,False,False,Saturday,1
+TRAY-038,8,,tweezer,empty,2025-02-06 05:03:00,Theatre A,INS-003,appendectomy,True,False,Thursday,5
+TRAY-044,4,suction tip,suction tip,fitted,2025-02-11 07:37:00,Theatre A,INS-010,appendectomy,False,False,Tuesday,7
+TRAY-026,3,clamp,clamp,fitted,2024-12-10 00:29:00,Theatre A,INS-002,c-section,False,False,Tuesday,0
+TRAY-033,5,,retractor,empty,2024-12-09 07:23:00,Theatre C,INS-003,cardiac bypass,True,False,Monday,7
+TRAY-046,5,tweezer,dilator,wrong,2024-12-02 21:52:00,Theatre C,INS-002,c-section,True,False,Monday,21
+TRAY-007,9,retractor,retractor,fitted,2025-02-16 06:45:00,Theatre C,INS-004,hip replacement,False,False,Sunday,6
+TRAY-033,8,,clamp,empty,2024-12-07 02:40:00,Theatre D,INS-005,appendectomy,True,False,Saturday,2
+TRAY-050,3,clamp,clamp,fitted,2025-01-26 17:45:00,Theatre D,INS-009,appendectomy,False,False,Sunday,17
+TRAY-008,2,retractor,retractor,fitted,2025-01-17 18:35:00,Theatre B,INS-007,c-section,False,False,Friday,18
+TRAY-003,5,,needle holder,empty,2024-12-06 11:13:00,Theatre B,INS-002,hip replacement,True,False,Friday,11
+TRAY-027,10,,retractor,empty,2024-12-31 05:51:00,Theatre B,INS-007,appendectomy,True,False,Tuesday,5
+TRAY-022,7,scissors,scissors,fitted,2025-02-28 03:24:00,Theatre A,INS-008,c-section,False,False,Friday,3
+TRAY-013,8,needle holder,needle holder,fitted,2024-12-30 07:01:00,Theatre B,INS-007,hip replacement,False,False,Monday,7
+TRAY-018,2,clamp,clamp,fitted,2025-02-04 12:43:00,Theatre C,INS-001,appendectomy,False,False,Tuesday,12
+TRAY-017,3,clamp,dilator,wrong,2024-12-05 03:38:00,Theatre D,INS-006,hip replacement,True,False,Thursday,3
+TRAY-033,2,,suction tip,empty,2024-12-25 08:02:00,Theatre D,INS-001,c-section,True,False,Wednesday,8
+TRAY-005,6,dilator,dilator,fitted,2024-12-16 23:57:00,Theatre C,INS-009,hip replacement,False,False,Monday,23
+TRAY-043,7,needle holder,needle holder,fitted,2025-01-07 17:08:00,Theatre B,INS-007,cardiac bypass,False,False,Tuesday,17
+TRAY-044,3,dilator,dilator,fitted,2025-01-21 17:53:00,Theatre A,INS-005,hip replacement,False,False,Tuesday,17
+TRAY-014,7,dilator,dilator,fitted,2025-01-11 14:28:00,Theatre D,INS-004,cardiac bypass,False,False,Saturday,14
+TRAY-048,3,forceps,forceps,fitted,2025-02-23 20:39:00,Theatre C,INS-002,c-section,False,False,Sunday,20
+TRAY-044,5,retractor,scissors,misfit,2024-12-04 01:15:00,Theatre D,INS-010,appendectomy,True,False,Wednesday,1
+TRAY-041,10,speculum,scissors,fitted,2025-02-02 12:15:00,Theatre B,INS-001,appendectomy,True,False,Sunday,12
+TRAY-015,3,tweezer,tweezer,fitted,2025-02-10 07:58:00,Theatre A,INS-008,c-section,False,False,Monday,7
+TRAY-030,9,tweezer,tweezer,fitted,2025-01-26 19:52:00,Theatre D,INS-009,cardiac bypass,False,False,Sunday,19
+TRAY-011,8,speculum,speculum,fitted,2025-01-01 20:17:00,Theatre D,INS-004,hip replacement,False,False,Wednesday,20
+TRAY-029,2,clamp,clamp,fitted,2025-01-12 10:57:00,Theatre A,INS-003,c-section,False,False,Sunday,10
+TRAY-015,7,forceps,retractor,misfit,2025-01-23 13:21:00,Theatre D,INS-007,appendectomy,True,False,Thursday,13
+TRAY-027,7,,dilator,empty,2024-12-03 18:24:00,Theatre D,INS-001,hip replacement,True,False,Tuesday,18
+TRAY-025,7,dilator,tweezer,misfit,2025-02-16 07:31:00,Theatre B,INS-005,cardiac bypass,True,False,Sunday,7
+TRAY-025,6,tweezer,suction tip,misfit,2024-12-17 19:34:00,Theatre A,INS-007,appendectomy,True,False,Tuesday,19
+TRAY-028,3,speculum,speculum,fitted,2025-01-03 12:20:00,Theatre B,INS-008,hip replacement,False,False,Friday,12
+TRAY-022,7,speculum,clamp,misfit,2025-01-02 02:30:00,Theatre A,INS-009,appendectomy,False,False,Thursday,2
+TRAY-023,4,scalpel,forceps,misfit,2024-12-04 07:12:00,Theatre A,INS-010,c-section,True,False,Wednesday,7
+TRAY-031,2,,dilator,empty,2025-01-29 22:16:00,Theatre C,INS-003,appendectomy,True,False,Wednesday,22
+TRAY-011,5,forceps,forceps,fitted,2025-01-09 18:43:00,Theatre D,INS-007,c-section,False,False,Thursday,18
+TRAY-005,10,scissors,scissors,fitted,2025-01-08 21:38:00,Theatre A,INS-010,appendectomy,False,False,Wednesday,21
+TRAY-023,9,suction tip,suction tip,fitted,2024-12-09 16:41:00,Theatre C,INS-001,cardiac bypass,False,False,Monday,16
+TRAY-032,2,tweezer,suction tip,wrong,2025-03-01 04:27:00,Theatre B,INS-009,hip replacement,True,False,Saturday,4
+TRAY-035,8,speculum,speculum,fitted,2025-02-14 08:20:00,Theatre B,INS-002,hip replacement,False,False,Friday,8
+TRAY-029,4,speculum,speculum,fitted,2025-02-24 12:21:00,Theatre A,INS-008,hip replacement,False,False,Monday,12
+TRAY-012,8,scissors,scissors,fitted,2025-01-03 10:17:00,Theatre C,INS-009,appendectomy,False,False,Friday,10
+TRAY-029,1,forceps,forceps,fitted,2025-01-21 22:15:00,Theatre C,INS-010,hip replacement,False,False,Tuesday,22
+TRAY-031,9,tweezer,tweezer,fitted,2025-02-09 10:22:00,Theatre D,INS-005,hip replacement,False,False,Sunday,10
+TRAY-017,4,suction tip,forceps,misfit,2024-12-16 23:34:00,Theatre B,INS-004,c-section,True,False,Monday,23
+TRAY-018,10,tweezer,tweezer,fitted,2024-12-13 06:18:00,Theatre B,INS-006,c-section,False,False,Friday,6
+TRAY-020,1,tweezer,tweezer,fitted,2024-12-06 01:35:00,Theatre C,INS-003,cardiac bypass,False,False,Friday,1
+TRAY-007,1,dilator,dilator,fitted,2025-01-31 14:21:00,Theatre B,INS-001,hip replacement,False,False,Friday,14
+TRAY-031,2,forceps,forceps,fitted,2024-12-10 18:40:00,Theatre A,INS-003,c-section,False,False,Tuesday,18
+TRAY-037,5,retractor,forceps,wrong,2025-02-10 13:38:00,Theatre B,INS-009,cardiac bypass,True,False,Monday,13
+TRAY-029,5,clamp,dilator,wrong,2025-02-11 19:03:00,Theatre A,INS-004,c-section,True,False,Tuesday,19
+TRAY-006,3,scissors,scissors,misfit,2024-12-10 05:00:00,Theatre D,INS-008,cardiac bypass,False,False,Tuesday,5
+TRAY-019,1,scissors,scissors,fitted,2025-01-06 22:55:00,Theatre D,INS-002,c-section,False,False,Monday,22
+TRAY-017,10,scissors,scissors,fitted,2025-02-08 07:41:00,Theatre B,INS-005,c-section,False,False,Saturday,7
+TRAY-005,1,needle holder,retractor,fitted,2025-01-26 03:29:00,Theatre C,INS-007,hip replacement,True,False,Sunday,3
+TRAY-032,8,forceps,forceps,fitted,2025-01-25 23:20:00,Theatre C,INS-001,appendectomy,False,False,Saturday,23
+TRAY-015,10,clamp,dilator,wrong,2025-02-12 01:48:00,Theatre B,INS-008,cardiac bypass,False,False,Wednesday,1
+TRAY-012,10,suction tip,suction tip,fitted,2025-02-01 02:30:00,Theatre C,INS-007,hip replacement,False,False,Saturday,2
+TRAY-021,2,retractor,retractor,fitted,2025-02-27 15:18:00,Theatre D,INS-009,appendectomy,False,False,Thursday,15
+TRAY-027,1,scissors,scissors,fitted,2025-02-18 15:40:00,Theatre D,INS-001,c-section,False,False,Tuesday,15
+TRAY-018,9,,retractor,empty,2025-01-26 22:31:00,Theatre A,INS-001,c-section,True,False,Sunday,22
+TRAY-020,9,scalpel,scalpel,fitted,2024-12-12 07:53:00,Theatre A,INS-008,appendectomy,False,False,Thursday,7
+TRAY-042,3,,speculum,empty,2025-01-07 16:45:00,Theatre C,INS-007,cardiac bypass,False,False,Tuesday,16
+TRAY-016,8,tweezer,tweezer,,2024-12-25 19:32:00,Theatre B,INS-002,hip replacement,False,False,Wednesday,19
+TRAY-050,7,,needle holder,empty,2025-02-03 08:52:00,Theatre A,INS-005,hip replacement,True,False,Monday,8
+TRAY-038,8,retractor,retractor,fitted,2025-01-31 11:21:00,Theatre D,INS-008,hip replacement,False,False,Friday,11
+TRAY-013,4,dilator,dilator,fitted,2025-01-22 01:20:00,Theatre D,INS-007,cardiac bypass,False,False,Wednesday,1
+TRAY-043,3,retractor,speculum,wrong,2025-02-03 18:21:00,Theatre A,INS-008,appendectomy,True,False,Monday,18
+TRAY-030,1,retractor,retractor,fitted,2025-02-22 04:04:00,Theatre D,INS-005,hip replacement,False,False,Saturday,4
+TRAY-040,7,,forceps,empty,2025-02-25 17:24:00,Theatre C,INS-008,appendectomy,True,False,Tuesday,17
+TRAY-016,5,speculum,scissors,,2024-12-13 20:45:00,Theatre A,INS-008,c-section,True,False,Friday,20
+TRAY-002,1,clamp,needle holder,misfit,2025-01-15 11:27:00,Theatre B,INS-004,cardiac bypass,True,False,Wednesday,11
+TRAY-012,3,retractor,retractor,fitted,2025-01-18 19:43:00,Theatre B,INS-008,c-section,False,False,Saturday,19
+TRAY-015,8,clamp,clamp,fitted,2025-02-24 00:57:00,Theatre D,INS-005,c-section,False,False,Monday,0
+TRAY-005,8,clamp,needle holder,wrong,2025-02-20 13:44:00,Theatre C,INS-008,hip replacement,True,False,Thursday,13
+TRAY-025,8,forceps,forceps,fitted,2025-02-12 11:36:00,Theatre C,INS-005,appendectomy,False,False,Wednesday,11
+TRAY-043,7,clamp,clamp,fitted,2025-02-26 23:03:00,Theatre D,INS-005,c-section,False,False,Wednesday,23
+TRAY-039,6,scissors,scissors,fitted,2025-02-18 08:43:00,Theatre B,INS-002,appendectomy,False,False,Tuesday,8
+TRAY-012,4,suction tip,retractor,misfit,2025-02-06 16:58:00,Theatre C,INS-003,hip replacement,False,False,Thursday,16
+TRAY-031,5,tweezer,needle holder,misfit,2024-12-10 04:48:00,Theatre B,INS-007,hip replacement,True,False,Tuesday,4
+TRAY-026,1,clamp,clamp,fitted,2025-01-28 11:43:00,Theatre C,INS-010,cardiac bypass,False,False,Tuesday,11
+TRAY-041,6,forceps,forceps,fitted,2025-01-30 00:39:00,Theatre C,INS-010,c-section,False,False,Thursday,0
+TRAY-042,2,,speculum,empty,2025-01-08 20:26:00,Theatre A,INS-003,appendectomy,False,False,Wednesday,20
+TRAY-020,8,forceps,forceps,fitted,2025-02-07 04:24:00,Theatre D,INS-006,cardiac bypass,False,False,Friday,4
+TRAY-038,3,suction tip,suction tip,fitted,2025-02-01 19:26:00,Theatre C,INS-001,hip replacement,False,False,Saturday,19
+TRAY-014,8,needle holder,speculum,wrong,2024-12-13 21:23:00,Theatre C,INS-001,cardiac bypass,True,False,Friday,21
+TRAY-008,8,forceps,forceps,fitted,2025-02-21 20:38:00,Theatre A,INS-001,hip replacement,False,False,Friday,20
+TRAY-016,3,dilator,dilator,fitted,2025-02-09 06:37:00,Theatre B,INS-004,hip replacement,False,False,Sunday,6
+TRAY-050,3,dilator,dilator,fitted,2024-12-19 04:34:00,Theatre C,INS-003,appendectomy,False,False,Thursday,4
+TRAY-043,1,retractor,retractor,fitted,2024-12-31 18:20:00,Theatre A,INS-003,hip replacement,False,False,Tuesday,18
+TRAY-004,3,suction tip,suction tip,fitted,2024-12-09 15:28:00,Theatre C,INS-009,appendectomy,False,False,Monday,15
+TRAY-029,9,,scissors,empty,2024-12-06 23:50:00,Theatre C,INS-008,appendectomy,True,False,Friday,23
+TRAY-031,7,suction tip,suction tip,fitted,2025-02-01 22:58:00,Theatre D,INS-002,appendectomy,False,False,Saturday,22
+TRAY-021,10,retractor,retractor,fitted,2025-01-05 19:40:00,Theatre C,INS-007,hip replacement,False,False,Sunday,19
+TRAY-030,9,dilator,dilator,fitted,2025-02-28 03:54:00,Theatre B,INS-007,cardiac bypass,False,False,Friday,3
+TRAY-015,7,speculum,needle holder,misfit,2025-01-23 23:06:00,Theatre C,INS-007,hip replacement,True,False,Thursday,23
+TRAY-024,3,speculum,speculum,fitted,2024-12-11 02:27:00,Theatre A,INS-006,c-section,False,False,Wednesday,2
+TRAY-036,1,tweezer,dilator,wrong,2025-01-12 21:07:00,Theatre D,INS-006,cardiac bypass,True,False,Sunday,21
+TRAY-047,1,clamp,clamp,fitted,2025-01-15 03:36:00,Theatre B,INS-003,cardiac bypass,False,False,Wednesday,3
+TRAY-015,2,suction tip,needle holder,misfit,2024-12-15 08:36:00,Theatre B,INS-007,appendectomy,True,False,Sunday,8
+TRAY-043,5,scalpel,scalpel,fitted,2025-02-28 09:58:00,Theatre C,INS-006,appendectomy,False,False,Friday,9
+TRAY-012,3,dilator,dilator,fitted,2024-12-09 04:47:00,Theatre A,INS-002,c-section,False,False,Monday,4
+TRAY-025,7,speculum,speculum,fitted,2025-01-17 09:46:00,Theatre C,INS-010,appendectomy,False,False,Friday,9
+TRAY-004,3,scalpel,retractor,misfit,2025-02-25 02:17:00,Theatre D,INS-007,cardiac bypass,True,False,Tuesday,2
+TRAY-027,5,forceps,scissors,misfit,2025-01-14 13:07:00,Theatre C,INS-010,cardiac bypass,True,False,Tuesday,13
+TRAY-020,1,scissors,scissors,fitted,2025-02-15 01:00:00,,INS-005,c-section,False,False,Saturday,1
+TRAY-050,3,clamp,clamp,fitted,2024-12-16 00:31:00,Theatre D,INS-003,c-section,False,False,Monday,0
+TRAY-025,9,scissors,scissors,fitted,2025-02-24 11:04:00,Theatre D,INS-001,cardiac bypass,False,False,Monday,11
+TRAY-002,8,,forceps,empty,2025-02-12 13:36:00,Theatre D,INS-007,hip replacement,True,False,Wednesday,13
+TRAY-002,6,tweezer,retractor,misfit,2025-02-27 11:05:00,Theatre D,INS-002,c-section,True,False,Thursday,11
+TRAY-026,9,forceps,forceps,fitted,2025-01-09 23:21:00,Theatre B,INS-006,c-section,False,False,Thursday,23
+TRAY-005,9,forceps,forceps,fitted,2024-12-25 11:22:00,Theatre B,INS-004,appendectomy,False,False,Wednesday,11
+TRAY-010,5,scissors,scissors,fitted,2024-12-20 20:04:00,Theatre B,INS-008,cardiac bypass,False,False,Friday,20
+TRAY-049,10,dilator,dilator,fitted,2025-02-11 20:40:00,Theatre C,INS-006,c-section,False,False,Tuesday,20
+TRAY-029,2,speculum,speculum,fitted,2025-01-08 08:37:00,Theatre A,INS-006,appendectomy,False,False,Wednesday,8
+TRAY-020,8,speculum,speculum,fitted,2025-01-17 09:04:00,Theatre A,INS-010,cardiac bypass,False,False,Friday,9
+TRAY-030,10,scalpel,tweezer,wrong,2025-01-27 18:41:00,Theatre B,INS-006,cardiac bypass,True,False,Monday,18
+TRAY-004,8,suction tip,forceps,misfit,2024-12-11 16:41:00,Theatre B,INS-001,c-section,True,False,Wednesday,16
+TRAY-029,9,tweezer,tweezer,fitted,2025-01-16 11:58:00,Theatre C,INS-007,cardiac bypass,False,False,Thursday,11
+TRAY-050,6,dilator,dilator,fitted,2025-02-19 20:21:00,Theatre A,INS-006,appendectomy,False,False,Wednesday,20
+TRAY-036,7,clamp,clamp,fitted,2025-02-23 19:55:00,Theatre B,INS-006,appendectomy,False,False,Sunday,19
+TRAY-038,3,needle holder,needle holder,fitted,2025-02-22 22:42:00,Theatre D,INS-003,appendectomy,False,False,Saturday,22
+TRAY-020,9,suction tip,suction tip,fitted,2025-01-12 04:42:00,Theatre A,INS-007,hip replacement,False,False,Sunday,4
+TRAY-002,6,clamp,clamp,fitted,2024-12-28 10:49:00,Theatre D,INS-004,c-section,False,False,Saturday,10
+TRAY-009,3,forceps,forceps,fitted,2024-12-13 16:49:00,Theatre A,INS-006,c-section,False,False,Friday,16
+TRAY-039,7,retractor,retractor,fitted,2025-02-27 19:51:00,Theatre B,INS-008,appendectomy,False,False,Thursday,19
+TRAY-027,6,needle holder,scissors,wrong,2025-01-27 07:34:00,Theatre B,INS-005,cardiac bypass,False,False,Monday,7
+TRAY-013,6,speculum,dilator,wrong,2025-01-06 12:32:00,Theatre D,INS-003,c-section,True,False,Monday,12
+TRAY-009,5,scalpel,scalpel,fitted,2025-01-17 17:59:00,Theatre A,INS-009,appendectomy,False,False,Friday,17
+TRAY-019,2,retractor,retractor,misfit,2025-02-04 04:53:00,Theatre D,INS-002,c-section,False,False,Tuesday,4
+TRAY-029,6,scalpel,scalpel,fitted,2025-01-20 16:23:00,Theatre B,INS-007,appendectomy,False,False,Monday,16
+TRAY-024,4,scalpel,scalpel,fitted,2024-12-13 22:41:00,Theatre C,INS-003,c-section,False,False,Friday,22
+TRAY-003,5,speculum,speculum,fitted,2024-12-18 22:30:00,Theatre D,INS-010,appendectomy,False,False,Wednesday,22
+TRAY-006,1,clamp,clamp,fitted,2024-12-20 17:46:00,Theatre D,INS-002,hip replacement,False,False,Friday,17
+TRAY-016,5,forceps,forceps,fitted,2025-01-23 20:50:00,Theatre D,INS-002,appendectomy,False,False,Thursday,20
+TRAY-032,10,tweezer,tweezer,fitted,2025-02-04 18:15:00,Theatre B,INS-005,cardiac bypass,False,False,Tuesday,18
+TRAY-001,10,needle holder,needle holder,fitted,2025-01-23 05:42:00,Theatre A,INS-009,hip replacement,False,False,Thursday,5
+TRAY-005,9,tweezer,tweezer,fitted,2025-02-03 17:01:00,Theatre D,INS-008,appendectomy,False,False,Monday,17
+TRAY-041,7,needle holder,needle holder,fitted,2024-12-03 11:50:00,Theatre A,INS-006,c-section,False,False,Tuesday,11
+TRAY-047,2,needle holder,dilator,fitted,2024-12-18 01:22:00,Theatre C,INS-003,cardiac bypass,False,False,Wednesday,1
+TRAY-031,3,retractor,retractor,fitted,2025-01-28 01:18:00,Theatre B,INS-001,c-section,False,False,Tuesday,1
+TRAY-003,6,clamp,clamp,fitted,2025-02-08 15:16:00,Theatre A,INS-004,hip replacement,False,False,Saturday,15
+TRAY-023,1,needle holder,needle holder,fitted,2025-01-17 13:56:00,Theatre D,INS-008,cardiac bypass,False,False,Friday,13
+TRAY-028,10,retractor,retractor,fitted,2025-01-11 03:05:00,Theatre C,INS-005,hip replacement,False,False,Saturday,3
+TRAY-029,10,suction tip,suction tip,fitted,2025-01-26 11:28:00,Theatre A,INS-006,cardiac bypass,False,False,Sunday,11
+TRAY-018,1,forceps,forceps,fitted,2025-01-21 11:32:00,Theatre B,INS-001,c-section,False,False,Tuesday,11
+TRAY-039,8,scalpel,scalpel,fitted,2024-12-31 20:23:00,Theatre C,INS-007,appendectomy,False,False,Tuesday,20
+TRAY-039,3,,speculum,empty,2025-01-17 14:48:00,Theatre A,INS-010,c-section,True,False,Friday,14
+TRAY-026,6,clamp,clamp,fitted,2024-12-15 00:47:00,Theatre B,INS-008,cardiac bypass,False,False,Sunday,0
+TRAY-036,2,tweezer,clamp,misfit,2024-12-28 19:18:00,Theatre D,INS-004,appendectomy,True,False,Saturday,19
+TRAY-005,8,,retractor,empty,2025-01-26 02:51:00,Theatre C,INS-006,appendectomy,True,False,Sunday,2
+TRAY-019,5,scissors,retractor,misfit,2025-01-16 16:14:00,Theatre A,INS-004,c-section,True,False,Thursday,16
+TRAY-032,1,needle holder,needle holder,fitted,2025-01-17 14:51:00,Theatre B,INS-010,appendectomy,False,False,Friday,14
+TRAY-005,5,tweezer,suction tip,wrong,2025-02-06 13:49:00,Theatre D,INS-010,appendectomy,True,False,Thursday,13
+TRAY-021,2,speculum,speculum,fitted,2025-02-05 11:08:00,Theatre B,INS-003,cardiac bypass,False,False,Wednesday,11
+TRAY-033,1,forceps,forceps,fitted,2025-01-08 05:10:00,Theatre C,INS-004,hip replacement,False,False,Wednesday,5
+TRAY-034,5,forceps,forceps,fitted,2025-02-20 17:17:00,Theatre B,INS-005,appendectomy,False,False,Thursday,17
+TRAY-033,3,,dilator,empty,2024-12-20 05:42:00,Theatre C,INS-010,appendectomy,True,False,Friday,5
+TRAY-002,2,,scalpel,empty,2025-02-12 08:41:00,Theatre B,INS-010,cardiac bypass,True,False,Wednesday,8
+TRAY-002,8,tweezer,tweezer,fitted,2025-01-08 15:15:00,Theatre D,INS-005,cardiac bypass,False,False,Wednesday,15
+TRAY-005,1,retractor,retractor,fitted,2025-01-31 14:13:00,Theatre C,INS-010,c-section,False,False,Friday,14
+TRAY-021,6,retractor,needle holder,wrong,2025-01-17 16:35:00,Theatre A,INS-006,c-section,True,False,Friday,16
+TRAY-018,8,scissors,scissors,fitted,2024-12-07 09:24:00,Theatre D,INS-004,c-section,False,False,Saturday,9
+TRAY-021,10,needle holder,needle holder,fitted,2024-12-21 15:32:00,Theatre D,INS-008,hip replacement,False,False,Saturday,15
+TRAY-032,1,,forceps,empty,2025-02-03 14:15:00,Theatre B,INS-010,hip replacement,True,False,Monday,14
+TRAY-019,8,,dilator,empty,2025-02-22 21:30:00,Theatre C,INS-009,appendectomy,True,False,Saturday,21
+TRAY-028,3,speculum,clamp,misfit,2025-01-16 01:25:00,Theatre A,INS-010,c-section,True,False,Thursday,1
+TRAY-019,2,suction tip,suction tip,fitted,2025-02-09 08:52:00,Theatre A,INS-003,appendectomy,False,False,Sunday,8
+TRAY-026,6,needle holder,needle holder,fitted,2025-01-16 04:12:00,Theatre D,INS-009,appendectomy,False,False,Thursday,4
+TRAY-003,1,tweezer,retractor,misfit,2025-02-05 14:09:00,Theatre B,INS-006,hip replacement,True,False,Wednesday,14
+TRAY-040,5,dilator,dilator,fitted,2025-02-04 17:31:00,Theatre C,INS-008,appendectomy,False,False,Tuesday,17
+TRAY-024,6,needle holder,forceps,wrong,2025-02-27 20:01:00,Theatre D,INS-005,c-section,True,False,Thursday,20
+TRAY-038,8,retractor,retractor,fitted,2025-02-18 12:09:00,Theatre B,INS-001,appendectomy,False,False,Tuesday,12
+TRAY-013,1,speculum,speculum,fitted,2024-12-20 13:44:00,Theatre B,INS-007,cardiac bypass,False,False,Friday,13
+TRAY-048,1,retractor,retractor,fitted,2025-02-10 10:42:00,Theatre D,INS-009,cardiac bypass,False,False,Monday,10
+TRAY-021,3,,speculum,empty,2025-01-13 17:22:00,Theatre C,INS-010,cardiac bypass,True,False,Monday,17
+TRAY-016,5,tweezer,tweezer,fitted,2025-01-08 09:45:00,Theatre B,INS-008,hip replacement,False,False,Wednesday,9
+TRAY-031,6,,tweezer,empty,2025-01-05 09:07:00,Theatre D,INS-007,hip replacement,False,False,Sunday,9
+TRAY-010,5,scalpel,scalpel,fitted,2024-12-11 11:59:00,Theatre D,INS-005,cardiac bypass,False,False,Wednesday,11
+TRAY-014,4,tweezer,tweezer,fitted,2025-02-10 22:17:00,Theatre B,INS-002,c-section,False,False,Monday,22
+TRAY-016,1,tweezer,tweezer,fitted,2024-12-30 01:06:00,Theatre D,INS-006,cardiac bypass,False,False,Monday,1
+TRAY-007,3,scissors,scalpel,wrong,2025-01-22 20:59:00,Theatre D,INS-008,c-section,True,False,Wednesday,20
+TRAY-019,6,clamp,clamp,fitted,2024-12-12 20:36:00,Theatre B,INS-009,appendectomy,False,False,Thursday,20
+TRAY-012,7,,retractor,empty,2024-12-05 12:50:00,Theatre D,INS-003,hip replacement,True,False,Thursday,12
+TRAY-001,5,dilator,dilator,fitted,2025-01-12 09:29:00,Theatre D,INS-003,cardiac bypass,False,False,Sunday,9
+TRAY-018,4,forceps,forceps,fitted,2025-01-28 20:16:00,Theatre B,INS-001,hip replacement,False,False,Tuesday,20
+TRAY-019,10,scissors,scissors,fitted,2025-02-20 12:52:00,Theatre D,INS-009,hip replacement,False,False,Thursday,12
+TRAY-006,7,forceps,forceps,fitted,2024-12-18 15:20:00,Theatre B,INS-001,hip replacement,False,False,Wednesday,15
+TRAY-025,4,needle holder,speculum,misfit,2025-01-08 18:46:00,Theatre A,INS-005,hip replacement,True,False,Wednesday,18
+TRAY-004,2,speculum,speculum,fitted,2025-01-21 21:32:00,Theatre C,INS-002,hip replacement,False,False,Tuesday,21
+TRAY-024,10,scissors,scissors,fitted,2024-12-18 15:09:00,Theatre D,INS-010,hip replacement,False,False,Wednesday,15
+TRAY-027,9,scissors,speculum,misfit,2025-01-01 21:48:00,Theatre A,INS-009,cardiac bypass,True,False,Wednesday,21
+TRAY-024,2,dilator,dilator,fitted,2025-02-09 16:12:00,Theatre B,INS-003,hip replacement,False,False,Sunday,16
+TRAY-034,8,forceps,forceps,fitted,2025-02-13 15:05:00,Theatre D,INS-001,cardiac bypass,False,False,Thursday,15
+TRAY-009,9,suction tip,suction tip,fitted,2024-12-08 17:29:00,Theatre C,INS-001,cardiac bypass,False,False,Sunday,17
+TRAY-017,1,scissors,scissors,fitted,2024-12-06 13:22:00,Theatre A,INS-009,appendectomy,False,False,Friday,13
+TRAY-005,8,scalpel,scalpel,fitted,2024-12-24 04:49:00,Theatre D,INS-006,cardiac bypass,False,False,Tuesday,4
+TRAY-029,7,suction tip,suction tip,fitted,2025-02-23 17:08:00,Theatre C,INS-002,c-section,False,False,Sunday,17
+TRAY-035,7,tweezer,tweezer,fitted,2024-12-29 00:48:00,Theatre A,INS-005,cardiac bypass,False,False,Sunday,0
+TRAY-044,9,suction tip,suction tip,fitted,2024-12-30 07:29:00,Theatre C,INS-003,hip replacement,False,False,Monday,7
+TRAY-013,2,speculum,scalpel,misfit,2025-02-17 00:15:00,Theatre B,INS-002,appendectomy,True,False,Monday,0
+TRAY-029,10,scalpel,scalpel,fitted,2024-12-06 12:28:00,Theatre B,INS-009,c-section,False,False,Friday,12
+TRAY-049,1,retractor,retractor,fitted,2025-01-07 07:52:00,Theatre C,INS-010,hip replacement,False,False,Tuesday,7
+TRAY-016,5,dilator,retractor,wrong,2024-12-29 13:19:00,Theatre C,INS-001,c-section,True,False,Sunday,13
+TRAY-028,9,speculum,speculum,fitted,2025-01-14 20:42:00,Theatre D,INS-009,hip replacement,False,False,Tuesday,20
+TRAY-045,7,suction tip,suction tip,fitted,2025-01-18 05:48:00,Theatre D,INS-004,c-section,False,False,Saturday,5
+TRAY-020,3,,speculum,empty,2025-02-10 13:26:00,Theatre B,INS-007,c-section,True,False,Monday,13
+TRAY-022,2,forceps,speculum,misfit,2025-02-07 23:53:00,Theatre B,INS-001,hip replacement,True,False,Friday,23
+TRAY-039,10,,scalpel,empty,2024-12-25 18:46:00,Theatre B,INS-008,c-section,True,False,Wednesday,18
+TRAY-022,5,scalpel,scalpel,fitted,2024-12-25 23:07:00,Theatre D,INS-004,c-section,False,False,Wednesday,23
+TRAY-026,4,tweezer,tweezer,fitted,2025-01-06 12:29:00,Theatre C,INS-005,hip replacement,False,False,Monday,12
+TRAY-024,9,speculum,speculum,fitted,2025-01-30 10:58:00,Theatre B,INS-006,hip replacement,False,False,Thursday,10
+TRAY-027,1,,dilator,empty,2024-12-19 00:16:00,Theatre D,INS-005,c-section,True,False,Thursday,0
+TRAY-015,7,speculum,dilator,fitted,2025-02-09 20:43:00,Theatre C,INS-005,cardiac bypass,False,False,Sunday,20
+TRAY-042,8,speculum,speculum,fitted,2025-01-15 05:08:00,Theatre D,INS-003,appendectomy,False,False,Wednesday,5
+TRAY-034,1,,forceps,empty,2025-02-24 01:48:00,Theatre A,INS-007,c-section,True,False,Monday,1
+TRAY-015,2,retractor,retractor,fitted,2025-02-03 14:23:00,Theatre A,INS-010,cardiac bypass,False,False,Monday,14
+TRAY-043,8,scalpel,scalpel,fitted,2025-02-09 13:00:00,Theatre A,INS-009,hip replacement,False,False,Sunday,13
+TRAY-035,5,scalpel,scalpel,fitted,2025-02-28 21:27:00,Theatre B,INS-002,appendectomy,False,False,Friday,21
+TRAY-034,3,scissors,scissors,fitted,2025-02-06 08:52:00,Theatre C,INS-005,cardiac bypass,False,False,Thursday,8
+TRAY-006,6,suction tip,suction tip,fitted,2025-01-01 22:14:00,Theatre C,INS-002,appendectomy,False,False,Wednesday,22
+TRAY-006,7,suction tip,suction tip,misfit,2025-01-30 01:40:00,Theatre A,INS-003,appendectomy,False,False,Thursday,1
+TRAY-032,7,needle holder,needle holder,fitted,2024-12-13 16:58:00,Theatre A,INS-004,c-section,False,False,Friday,16
+TRAY-045,10,speculum,speculum,fitted,2024-12-10 21:59:00,Theatre C,INS-009,appendectomy,False,False,Tuesday,21
+TRAY-012,6,scissors,scalpel,wrong,2025-01-20 02:19:00,Theatre B,INS-010,c-section,True,False,Monday,2
+TRAY-025,9,needle holder,needle holder,fitted,2024-12-18 22:46:00,Theatre A,INS-009,hip replacement,False,False,Wednesday,22
+TRAY-004,2,suction tip,suction tip,fitted,2024-12-10 10:38:00,Theatre D,INS-006,appendectomy,False,False,Tuesday,10
+TRAY-041,5,speculum,speculum,fitted,2025-01-15 17:24:00,Theatre D,INS-003,cardiac bypass,False,False,Wednesday,17
+TRAY-006,10,forceps,clamp,misfit,2024-12-11 08:09:00,Theatre D,INS-003,cardiac bypass,True,False,Wednesday,8
+TRAY-028,8,tweezer,tweezer,fitted,2025-01-22 03:01:00,Theatre A,INS-006,appendectomy,False,False,Wednesday,3
+TRAY-039,10,,needle holder,empty,2024-12-02 09:26:00,Theatre D,INS-002,c-section,True,False,Monday,9
+TRAY-011,7,retractor,retractor,,2025-01-08 08:31:00,Theatre B,INS-002,c-section,False,False,Wednesday,8
+TRAY-028,5,suction tip,suction tip,fitted,2024-12-10 11:16:00,Theatre B,INS-008,c-section,False,False,Tuesday,11
+TRAY-030,2,retractor,retractor,fitted,2025-01-20 10:53:00,Theatre D,INS-006,cardiac bypass,False,False,Monday,10
+TRAY-022,7,dilator,dilator,fitted,2025-01-11 19:44:00,Theatre B,INS-008,hip replacement,False,False,Saturday,19
+TRAY-012,7,needle holder,needle holder,fitted,2025-02-27 20:31:00,Theatre B,INS-006,cardiac bypass,False,False,Thursday,20
+TRAY-018,7,needle holder,needle holder,fitted,2025-02-11 06:37:00,Theatre B,INS-009,appendectomy,False,False,Tuesday,6
+TRAY-047,8,scissors,scissors,fitted,2025-01-07 22:04:00,Theatre D,INS-008,c-section,False,False,Tuesday,22
+TRAY-041,5,scissors,scissors,fitted,2024-12-20 22:27:00,Theatre D,INS-002,cardiac bypass,False,False,Friday,22
+TRAY-007,4,needle holder,needle holder,fitted,2025-02-17 01:36:00,Theatre D,INS-006,cardiac bypass,False,False,Monday,1
+TRAY-007,1,forceps,forceps,fitted,2025-02-04 23:33:00,Theatre B,INS-008,hip replacement,False,False,Tuesday,23
+TRAY-026,8,dilator,dilator,fitted,2024-12-20 11:01:00,Theatre D,INS-002,hip replacement,False,False,Friday,11
+TRAY-027,2,scissors,forceps,misfit,2025-01-14 09:21:00,Theatre D,INS-004,cardiac bypass,True,False,Tuesday,9
+TRAY-007,8,speculum,speculum,fitted,2025-01-08 01:51:00,Theatre A,INS-001,hip replacement,False,False,Wednesday,1
+TRAY-042,2,,retractor,empty,2025-01-01 16:11:00,Theatre B,INS-006,cardiac bypass,False,False,Wednesday,16
+TRAY-015,7,retractor,retractor,fitted,2025-02-23 13:25:00,Theatre A,INS-010,c-section,False,False,Sunday,13
+TRAY-029,10,suction tip,suction tip,fitted,2025-03-01 06:13:00,Theatre C,INS-002,appendectomy,False,False,Saturday,6
+TRAY-035,3,needle holder,needle holder,fitted,2025-01-28 03:16:00,Theatre D,INS-009,hip replacement,False,False,Tuesday,3
+TRAY-039,7,dilator,dilator,fitted,2024-12-15 11:22:00,Theatre D,INS-010,c-section,False,False,Sunday,11
+TRAY-044,5,dilator,dilator,fitted,2025-02-25 04:20:00,Theatre A,INS-004,hip replacement,False,False,Tuesday,4
+TRAY-008,3,needle holder,needle holder,fitted,2025-02-04 12:26:00,Theatre B,INS-010,cardiac bypass,False,False,Tuesday,12
+TRAY-028,3,speculum,speculum,fitted,2025-02-27 20:59:00,Theatre B,INS-009,c-section,False,False,Thursday,20
+TRAY-032,5,retractor,retractor,misfit,2025-01-27 19:03:00,Theatre C,INS-001,cardiac bypass,False,False,Monday,19
+TRAY-009,4,dilator,suction tip,wrong,2025-02-22 15:26:00,Theatre D,INS-007,cardiac bypass,True,False,Saturday,15
+TRAY-006,10,clamp,scalpel,misfit,2025-01-07 01:17:00,Theatre B,INS-009,hip replacement,True,False,Tuesday,1
+TRAY-030,10,speculum,speculum,fitted,2024-12-15 18:07:00,Theatre C,INS-009,hip replacement,False,False,Sunday,18
+TRAY-035,1,speculum,speculum,fitted,2025-01-24 03:47:00,Theatre B,INS-005,appendectomy,False,False,Friday,3
+TRAY-029,5,,needle holder,empty,2024-12-12 14:55:00,Theatre A,INS-004,c-section,True,False,Thursday,14
+TRAY-038,6,dilator,dilator,fitted,2024-12-22 19:08:00,Theatre B,INS-004,appendectomy,False,False,Sunday,19
+TRAY-037,6,tweezer,tweezer,fitted,2025-02-07 05:20:00,Theatre C,INS-005,hip replacement,False,False,Friday,5
+TRAY-033,2,speculum,retractor,wrong,2024-12-08 08:55:00,Theatre B,INS-003,c-section,True,False,Sunday,8
+TRAY-021,4,suction tip,suction tip,fitted,2025-02-12 20:17:00,Theatre D,INS-007,cardiac bypass,False,False,Wednesday,20
+TRAY-005,2,suction tip,suction tip,fitted,2025-01-05 22:59:00,Theatre C,INS-008,cardiac bypass,False,False,Sunday,22
+TRAY-021,10,,scalpel,empty,2024-12-12 23:29:00,Theatre C,INS-002,cardiac bypass,True,False,Thursday,23
+TRAY-028,4,speculum,speculum,fitted,2025-01-06 10:35:00,Theatre B,INS-010,cardiac bypass,False,False,Monday,10
+TRAY-022,1,scalpel,scalpel,fitted,2025-01-28 00:07:00,Theatre B,INS-008,cardiac bypass,False,False,Tuesday,0
+TRAY-001,7,retractor,scissors,wrong,2025-02-22 09:10:00,Theatre C,INS-002,hip replacement,True,False,Saturday,9
+TRAY-024,3,scalpel,scalpel,fitted,2025-01-09 23:44:00,Theatre B,INS-007,appendectomy,False,False,Thursday,23
+TRAY-046,2,scalpel,scalpel,fitted,2024-12-10 04:37:00,Theatre B,INS-009,cardiac bypass,False,False,Tuesday,4
+TRAY-001,1,speculum,needle holder,misfit,2025-02-27 04:30:00,Theatre A,INS-004,cardiac bypass,True,False,Thursday,4
+TRAY-007,2,needle holder,needle holder,fitted,2025-01-08 04:24:00,Theatre B,INS-003,appendectomy,False,False,Wednesday,4
+TRAY-034,10,scalpel,scalpel,fitted,2024-12-22 14:22:00,Theatre B,INS-003,cardiac bypass,False,False,Sunday,14
+TRAY-040,8,scissors,scissors,fitted,2024-12-13 04:48:00,Theatre A,INS-010,cardiac bypass,False,False,Friday,4
+TRAY-023,7,scissors,needle holder,misfit,2025-01-05 20:05:00,Theatre B,INS-009,hip replacement,True,False,Sunday,20
+TRAY-045,1,clamp,clamp,fitted,2025-02-16 16:12:00,Theatre D,INS-005,appendectomy,False,False,Sunday,16
+TRAY-016,8,suction tip,suction tip,fitted,2025-02-02 20:38:00,Theatre A,INS-009,appendectomy,False,False,Sunday,20
+TRAY-024,6,retractor,retractor,fitted,2025-02-11 13:23:00,Theatre B,INS-008,appendectomy,False,False,Tuesday,13
+TRAY-002,10,forceps,forceps,fitted,2024-12-28 01:59:00,Theatre A,INS-007,hip replacement,False,False,Saturday,1
+TRAY-041,9,suction tip,suction tip,fitted,2025-01-21 02:40:00,Theatre B,INS-005,appendectomy,False,False,Tuesday,2
+TRAY-020,2,,tweezer,empty,2024-12-20 17:20:00,Theatre D,INS-010,appendectomy,True,False,Friday,17
+TRAY-028,4,scalpel,scalpel,fitted,2025-01-25 03:29:00,Theatre A,INS-005,c-section,False,False,Saturday,3
+TRAY-008,1,scissors,retractor,misfit,2025-02-02 11:33:00,Theatre C,INS-003,hip replacement,True,False,Sunday,11
+TRAY-050,5,scalpel,forceps,misfit,2025-01-12 13:17:00,Theatre A,INS-005,appendectomy,True,False,Sunday,13
+TRAY-033,6,scalpel,scalpel,fitted,2025-02-11 05:23:00,Theatre B,INS-005,appendectomy,False,False,Tuesday,5
+TRAY-037,2,scalpel,scissors,misfit,2024-12-06 00:15:00,Theatre A,INS-008,hip replacement,True,False,Friday,0
+TRAY-010,3,scalpel,scalpel,fitted,2025-02-22 13:14:00,Theatre C,INS-004,cardiac bypass,False,False,Saturday,13
+TRAY-047,6,suction tip,clamp,misfit,2024-12-16 16:43:00,Theatre A,INS-003,c-section,True,False,Monday,16
+TRAY-003,7,,forceps,empty,2025-01-06 09:20:00,Theatre A,INS-009,cardiac bypass,True,False,Monday,9
+TRAY-013,5,scissors,dilator,misfit,2025-01-29 11:37:00,Theatre D,INS-004,c-section,True,False,Wednesday,11
+TRAY-027,1,scissors,scissors,fitted,2025-02-20 22:56:00,Theatre A,INS-006,appendectomy,False,False,Thursday,22
+TRAY-049,7,clamp,clamp,fitted,2025-02-06 07:26:00,Theatre D,INS-001,c-section,False,False,Thursday,7
+TRAY-046,5,forceps,forceps,fitted,2024-12-30 16:26:00,Theatre C,INS-008,appendectomy,False,False,Monday,16
+TRAY-038,2,tweezer,tweezer,fitted,2025-01-20 02:37:00,Theatre A,INS-007,c-section,False,False,Monday,2
+TRAY-016,5,,clamp,empty,2025-01-20 22:53:00,Theatre C,INS-006,cardiac bypass,True,False,Monday,22
+TRAY-005,4,,retractor,misfit,2024-12-20 03:10:00,Theatre D,INS-008,hip replacement,True,False,Friday,3
+TRAY-035,6,scissors,scissors,fitted,2025-01-29 08:54:00,Theatre A,INS-002,c-section,False,False,Wednesday,8
+TRAY-044,5,dilator,dilator,fitted,2025-01-11 04:05:00,Theatre B,INS-006,cardiac bypass,False,False,Saturday,4
+TRAY-033,1,clamp,clamp,fitted,2024-12-23 00:25:00,Theatre D,INS-009,c-section,False,False,Monday,0
+TRAY-007,8,scissors,forceps,misfit,2024-12-16 00:03:00,Theatre B,INS-003,c-section,True,False,Monday,0
+TRAY-024,2,dilator,dilator,fitted,2024-12-10 00:04:00,Theatre B,INS-008,c-section,False,False,Tuesday,0
+TRAY-006,6,forceps,forceps,fitted,2025-01-29 01:10:00,Theatre D,INS-007,cardiac bypass,False,False,Wednesday,1
+TRAY-002,7,suction tip,suction tip,fitted,2024-12-28 05:17:00,Theatre C,INS-008,c-section,False,False,Saturday,5
+TRAY-003,10,dilator,dilator,fitted,2025-02-21 09:31:00,Theatre D,INS-009,cardiac bypass,False,False,Friday,9
+TRAY-004,2,clamp,clamp,fitted,2025-01-23 06:41:00,Theatre B,INS-009,appendectomy,False,False,Thursday,6
+TRAY-025,6,speculum,speculum,fitted,2025-02-01 11:58:00,Theatre C,INS-007,hip replacement,False,False,Saturday,11
+TRAY-012,1,needle holder,needle holder,fitted,2024-12-04 08:03:00,Theatre D,INS-009,hip replacement,False,False,Wednesday,8
+TRAY-050,10,forceps,scissors,wrong,2025-01-01 21:15:00,Theatre C,INS-009,appendectomy,True,False,Wednesday,21
+TRAY-015,10,suction tip,suction tip,fitted,2024-12-23 05:15:00,Theatre C,INS-006,appendectomy,False,False,Monday,5
+TRAY-046,6,dilator,dilator,fitted,2025-02-11 06:53:00,Theatre D,INS-009,hip replacement,False,False,Tuesday,6
+TRAY-012,8,scalpel,scalpel,fitted,2024-12-30 19:14:00,Theatre A,INS-009,cardiac bypass,False,False,Monday,19
+TRAY-001,6,dilator,dilator,fitted,2024-12-17 10:45:00,Theatre B,INS-006,appendectomy,False,False,Tuesday,10
+TRAY-002,3,retractor,dilator,misfit,2024-12-15 16:55:00,Theatre C,INS-002,hip replacement,True,False,Sunday,16
+TRAY-043,7,dilator,dilator,fitted,2025-01-08 10:08:00,Theatre B,INS-007,cardiac bypass,False,False,Wednesday,10
+TRAY-042,6,dilator,retractor,misfit,2025-02-27 19:50:00,Theatre C,INS-004,c-section,True,False,Thursday,19
+TRAY-047,5,retractor,retractor,fitted,2024-12-01 22:36:00,Theatre D,INS-010,appendectomy,False,False,Sunday,22
+TRAY-012,10,,needle holder,empty,2025-02-17 07:40:00,Theatre A,INS-008,c-section,True,False,Monday,7
+TRAY-005,4,retractor,needle holder,wrong,2025-02-20 02:52:00,Theatre C,INS-008,appendectomy,True,False,Thursday,2
+TRAY-016,2,needle holder,needle holder,fitted,2024-12-14 23:00:00,Theatre A,INS-007,cardiac bypass,False,False,Saturday,23
+TRAY-047,7,,retractor,empty,2025-02-02 12:22:00,Theatre D,INS-002,cardiac bypass,True,False,Sunday,12
+TRAY-037,4,retractor,retractor,fitted,2024-12-05 09:01:00,Theatre C,INS-005,appendectomy,False,False,Thursday,9
+TRAY-005,6,,retractor,empty,2024-12-21 23:04:00,Theatre A,INS-006,cardiac bypass,True,False,Saturday,23
+TRAY-028,3,,dilator,empty,2024-12-21 01:06:00,Theatre C,INS-004,c-section,True,False,Saturday,1
+TRAY-036,9,clamp,clamp,fitted,2025-01-08 07:06:00,Theatre A,INS-007,cardiac bypass,False,False,Wednesday,7
+TRAY-010,1,needle holder,needle holder,fitted,2024-12-12 09:52:00,Theatre D,INS-004,appendectomy,False,False,Thursday,9
+TRAY-002,4,retractor,retractor,fitted,2024-12-11 15:54:00,Theatre A,INS-005,cardiac bypass,False,False,Wednesday,15
+TRAY-031,8,clamp,clamp,fitted,2025-02-08 12:11:00,Theatre C,INS-007,hip replacement,False,False,Saturday,12
+TRAY-012,8,scalpel,scalpel,fitted,2025-01-29 08:14:00,Theatre C,INS-010,appendectomy,False,False,Wednesday,8
+TRAY-010,2,forceps,forceps,fitted,2025-02-08 13:48:00,Theatre B,INS-009,appendectomy,False,False,Saturday,13
+TRAY-025,9,tweezer,suction tip,wrong,2025-02-12 07:30:00,Theatre C,INS-002,cardiac bypass,False,False,Wednesday,7
+TRAY-046,1,tweezer,tweezer,fitted,2025-02-05 18:43:00,Theatre B,INS-002,cardiac bypass,False,False,Wednesday,18
+TRAY-012,3,retractor,scissors,misfit,2024-12-06 13:05:00,Theatre D,INS-004,c-section,True,False,Friday,13
+TRAY-017,6,forceps,forceps,fitted,2025-02-10 12:35:00,Theatre C,INS-005,cardiac bypass,False,False,Monday,12
+TRAY-001,10,dilator,dilator,fitted,2025-01-23 03:26:00,Theatre B,INS-003,appendectomy,False,False,Thursday,3
+TRAY-007,10,dilator,forceps,misfit,2025-01-14 13:16:00,Theatre D,INS-008,cardiac bypass,True,False,Tuesday,13
+TRAY-018,7,retractor,retractor,fitted,2025-02-26 22:25:00,Theatre A,INS-007,hip replacement,False,False,Wednesday,22
+TRAY-045,4,needle holder,scalpel,misfit,2025-01-17 00:21:00,Theatre C,INS-005,hip replacement,True,False,Friday,0
+TRAY-045,2,scissors,scissors,fitted,2025-01-26 10:17:00,Theatre D,INS-010,appendectomy,False,False,Sunday,10
+TRAY-046,9,suction tip,suction tip,fitted,2025-02-06 18:01:00,Theatre B,INS-004,c-section,False,False,Thursday,18
+TRAY-004,4,scalpel,scalpel,fitted,2025-01-16 22:12:00,Theatre C,INS-006,cardiac bypass,False,False,Thursday,22
+TRAY-033,7,forceps,forceps,fitted,2024-12-31 11:31:00,Theatre D,INS-003,cardiac bypass,False,False,Tuesday,11
+TRAY-038,9,needle holder,needle holder,fitted,2025-01-03 23:53:00,Theatre A,INS-005,appendectomy,False,False,Friday,23
+TRAY-025,1,,retractor,empty,2024-12-28 07:41:00,Theatre B,INS-004,hip replacement,True,False,Saturday,7
+TRAY-039,5,clamp,clamp,fitted,2025-01-18 11:29:00,Theatre C,INS-004,cardiac bypass,False,False,Saturday,11
+TRAY-020,9,dilator,dilator,fitted,2024-12-14 00:32:00,Theatre C,INS-009,hip replacement,False,False,Saturday,0
+TRAY-020,2,speculum,speculum,fitted,2025-01-05 20:20:00,Theatre C,INS-005,hip replacement,False,False,Sunday,20
+TRAY-013,3,scalpel,tweezer,misfit,2025-02-15 12:42:00,Theatre C,INS-003,appendectomy,True,False,Saturday,12
+TRAY-019,5,suction tip,suction tip,fitted,2024-12-05 18:45:00,Theatre B,INS-006,c-section,False,False,Thursday,18
+TRAY-044,9,,speculum,empty,2025-02-24 11:32:00,Theatre C,INS-003,c-section,True,False,Monday,11
+TRAY-031,3,dilator,clamp,misfit,2024-12-24 21:57:00,Theatre C,INS-002,c-section,True,False,Tuesday,21
+TRAY-048,5,needle holder,suction tip,misfit,2025-01-17 08:37:00,Theatre C,INS-008,appendectomy,True,False,Friday,8
+TRAY-041,10,,dilator,empty,2024-12-10 15:56:00,Theatre B,INS-009,appendectomy,True,False,Tuesday,15
+TRAY-025,9,clamp,clamp,fitted,2024-12-20 04:12:00,Theatre C,INS-007,cardiac bypass,False,False,Friday,4
+TRAY-010,6,tweezer,retractor,misfit,2025-01-12 20:11:00,Theatre C,INS-001,appendectomy,True,False,Sunday,20
+TRAY-014,3,speculum,dilator,misfit,2024-12-12 04:39:00,Theatre D,INS-007,cardiac bypass,True,False,Thursday,4
+TRAY-031,7,scalpel,scalpel,fitted,2024-12-26 23:23:00,Theatre A,INS-006,c-section,False,False,Thursday,23
+TRAY-002,1,scissors,scissors,fitted,2025-01-14 09:08:00,Theatre A,INS-007,hip replacement,False,False,Tuesday,9
+TRAY-011,2,scalpel,scalpel,fitted,2025-01-07 14:46:00,Theatre C,INS-007,c-section,False,False,Tuesday,14
+TRAY-022,8,retractor,needle holder,,2025-01-21 00:14:00,Theatre B,INS-003,c-section,True,False,Tuesday,0
+TRAY-038,9,retractor,retractor,fitted,2025-02-22 01:24:00,Theatre C,INS-009,appendectomy,False,False,Saturday,1
+TRAY-039,1,forceps,forceps,fitted,2024-12-03 01:44:00,Theatre A,INS-007,cardiac bypass,False,False,Tuesday,1
+TRAY-025,2,tweezer,tweezer,fitted,2025-02-28 04:13:00,Theatre A,INS-005,cardiac bypass,False,False,Friday,4
+TRAY-043,2,tweezer,tweezer,fitted,2025-02-16 22:08:00,Theatre D,INS-002,appendectomy,False,False,Sunday,22
+TRAY-019,2,forceps,forceps,fitted,2025-02-16 06:49:00,Theatre C,INS-009,c-section,False,False,Sunday,6
+TRAY-023,7,clamp,clamp,fitted,2025-02-09 15:58:00,Theatre B,INS-008,hip replacement,False,False,Sunday,15
+TRAY-016,1,scalpel,scalpel,fitted,2024-12-15 18:42:00,Theatre D,INS-003,appendectomy,False,False,Sunday,18
+TRAY-050,9,retractor,forceps,misfit,2025-01-02 20:14:00,Theatre D,INS-005,hip replacement,True,False,Thursday,20
+TRAY-007,3,,scalpel,empty,2025-01-16 21:20:00,Theatre D,INS-002,appendectomy,True,False,Thursday,21
+TRAY-003,1,retractor,retractor,fitted,2024-12-22 10:22:00,Theatre D,INS-010,hip replacement,False,False,Sunday,10
+TRAY-047,2,retractor,needle holder,misfit,2024-12-15 12:25:00,Theatre D,INS-005,cardiac bypass,True,False,Sunday,12
+TRAY-031,7,retractor,retractor,fitted,2025-02-28 23:03:00,Theatre B,INS-002,cardiac bypass,False,False,Friday,23
+TRAY-038,8,dilator,dilator,fitted,2024-12-24 19:24:00,Theatre C,INS-010,appendectomy,False,False,Tuesday,19
+TRAY-044,3,,speculum,empty,2024-12-15 13:28:00,Theatre A,INS-002,hip replacement,True,False,Sunday,13
+TRAY-001,9,scissors,dilator,misfit,2025-02-24 10:33:00,Theatre A,INS-007,c-section,True,False,Monday,10
+TRAY-043,7,dilator,retractor,misfit,2025-02-17 01:00:00,Theatre B,INS-009,cardiac bypass,True,False,Monday,1
+TRAY-011,2,speculum,speculum,fitted,2025-01-12 08:03:00,Theatre B,INS-009,cardiac bypass,False,False,Sunday,8
+TRAY-026,4,forceps,forceps,fitted,2025-02-12 14:05:00,,INS-008,hip replacement,False,False,Wednesday,14
+TRAY-008,8,scalpel,scalpel,fitted,2025-01-22 01:35:00,Theatre A,INS-002,hip replacement,False,False,Wednesday,1
+TRAY-033,9,scissors,scissors,fitted,2025-01-28 10:23:00,Theatre A,INS-004,cardiac bypass,False,False,Tuesday,10
+TRAY-022,9,dilator,dilator,fitted,2025-02-23 11:45:00,Theatre D,INS-002,appendectomy,False,False,Sunday,11
+TRAY-049,4,scalpel,scalpel,fitted,2025-02-20 09:35:00,Theatre C,INS-002,appendectomy,False,False,Thursday,9
+TRAY-011,8,speculum,retractor,misfit,2024-12-14 08:39:00,Theatre B,INS-004,appendectomy,False,False,Saturday,8
+TRAY-026,4,scissors,speculum,misfit,2025-01-13 03:48:00,Theatre D,INS-001,appendectomy,True,False,Monday,3
+TRAY-029,8,retractor,dilator,wrong,2025-02-02 00:33:00,Theatre A,INS-009,cardiac bypass,True,False,Sunday,0
+TRAY-031,9,retractor,retractor,fitted,2024-12-23 23:52:00,Theatre B,INS-002,cardiac bypass,False,False,Monday,23
+TRAY-043,10,,dilator,empty,2025-02-03 12:26:00,Theatre B,INS-005,cardiac bypass,False,False,Monday,12
+TRAY-019,8,retractor,retractor,fitted,2025-02-16 22:56:00,Theatre C,INS-009,hip replacement,False,False,Sunday,22
+TRAY-046,9,scissors,scissors,fitted,2025-02-18 22:18:00,Theatre C,INS-003,c-section,False,False,Tuesday,22
+TRAY-033,9,suction tip,needle holder,misfit,2025-02-10 15:37:00,Theatre D,INS-009,hip replacement,True,False,Monday,15
+TRAY-028,1,tweezer,tweezer,fitted,2025-01-18 04:03:00,Theatre A,INS-004,hip replacement,False,False,Saturday,4
+TRAY-049,3,clamp,clamp,fitted,2024-12-19 01:44:00,Theatre C,INS-004,appendectomy,False,False,Thursday,1
+TRAY-023,8,forceps,forceps,fitted,2025-02-25 23:35:00,Theatre B,INS-009,cardiac bypass,False,False,Tuesday,23
+TRAY-016,9,clamp,clamp,fitted,2024-12-07 12:24:00,Theatre D,INS-006,appendectomy,False,False,Saturday,12
+TRAY-001,5,scissors,scissors,fitted,2025-01-26 07:58:00,Theatre C,INS-010,c-section,False,False,Sunday,7
+TRAY-050,4,clamp,clamp,fitted,2025-02-26 02:11:00,Theatre B,INS-009,appendectomy,False,False,Wednesday,2
+TRAY-025,1,suction tip,suction tip,fitted,2025-01-03 04:10:00,Theatre C,INS-001,hip replacement,False,False,Friday,4
+TRAY-030,3,scalpel,scalpel,fitted,2025-01-11 19:03:00,Theatre C,INS-008,hip replacement,False,False,Saturday,19
+TRAY-005,6,tweezer,tweezer,fitted,2024-12-24 16:04:00,Theatre B,INS-007,cardiac bypass,False,False,Tuesday,16
+TRAY-006,6,,scissors,empty,2025-02-23 10:21:00,Theatre C,INS-005,c-section,False,False,Sunday,10
+TRAY-040,9,scalpel,speculum,wrong,2024-12-15 21:22:00,Theatre D,INS-004,c-section,False,False,Sunday,21
+TRAY-044,6,,suction tip,empty,2024-12-15 12:16:00,Theatre C,INS-001,hip replacement,True,False,Sunday,12
+TRAY-033,8,speculum,speculum,fitted,2025-02-22 06:20:00,Theatre A,INS-002,c-section,False,False,Saturday,6
+TRAY-050,9,tweezer,tweezer,fitted,2024-12-09 06:42:00,Theatre B,INS-007,appendectomy,False,False,Monday,6
+TRAY-014,9,suction tip,suction tip,fitted,2024-12-10 23:43:00,Theatre B,INS-001,cardiac bypass,False,False,Tuesday,23
+TRAY-046,6,scalpel,scalpel,fitted,2024-12-07 05:50:00,Theatre C,INS-009,appendectomy,False,False,Saturday,5
+TRAY-037,4,clamp,clamp,fitted,2025-01-27 20:25:00,Theatre D,INS-006,appendectomy,False,False,Monday,20
+TRAY-025,2,tweezer,tweezer,fitted,2025-02-18 02:48:00,Theatre A,INS-002,hip replacement,False,False,Tuesday,2
+TRAY-033,2,needle holder,clamp,misfit,2025-02-16 02:18:00,Theatre D,INS-007,cardiac bypass,True,False,Sunday,2
+TRAY-002,8,retractor,retractor,fitted,2024-12-18 23:25:00,Theatre C,INS-003,hip replacement,False,False,Wednesday,23
+TRAY-044,6,scalpel,scalpel,fitted,2025-02-10 04:07:00,Theatre A,INS-001,cardiac bypass,False,False,Monday,4
+TRAY-035,9,forceps,forceps,fitted,2025-01-14 06:26:00,Theatre B,INS-003,c-section,False,False,Tuesday,6
+TRAY-015,10,clamp,clamp,fitted,2024-12-24 21:51:00,Theatre A,INS-009,cardiac bypass,False,False,Tuesday,21
+TRAY-042,9,forceps,forceps,fitted,2024-12-09 08:06:00,Theatre B,INS-010,cardiac bypass,False,False,Monday,8
+TRAY-022,6,retractor,retractor,fitted,2024-12-31 03:18:00,Theatre A,INS-004,hip replacement,False,False,Tuesday,3
+TRAY-032,8,needle holder,needle holder,fitted,2025-01-09 22:37:00,Theatre B,INS-010,hip replacement,False,False,Thursday,22
+TRAY-021,7,retractor,retractor,fitted,2025-01-01 07:45:00,Theatre D,INS-005,hip replacement,False,False,Wednesday,7
+TRAY-009,6,speculum,speculum,fitted,2025-01-15 09:31:00,Theatre A,INS-003,appendectomy,False,False,Wednesday,9
+TRAY-018,3,tweezer,tweezer,fitted,2025-02-19 02:46:00,Theatre A,INS-001,appendectomy,False,False,Wednesday,2
+TRAY-038,10,scissors,suction tip,misfit,2024-12-05 17:16:00,Theatre D,INS-003,hip replacement,True,False,Thursday,17
+TRAY-050,10,clamp,clamp,fitted,2025-02-03 16:05:00,Theatre D,INS-006,appendectomy,False,False,Monday,16
+TRAY-043,4,dilator,dilator,fitted,2025-02-04 04:28:00,Theatre B,INS-003,c-section,False,False,Tuesday,4
+TRAY-048,8,needle holder,needle holder,fitted,2025-02-01 07:04:00,Theatre C,INS-006,c-section,False,False,Saturday,7
+TRAY-003,4,,tweezer,empty,2025-01-16 12:30:00,Theatre D,INS-001,appendectomy,False,False,Thursday,12
+TRAY-021,2,tweezer,tweezer,fitted,2025-01-05 23:16:00,Theatre B,INS-007,cardiac bypass,False,False,Sunday,23
+TRAY-024,10,forceps,forceps,fitted,2025-01-18 07:33:00,Theatre D,INS-006,hip replacement,False,False,Saturday,7
+TRAY-032,8,dilator,dilator,fitted,2024-12-18 14:10:00,Theatre B,INS-002,hip replacement,False,False,Wednesday,14
+TRAY-014,3,retractor,retractor,fitted,2025-02-16 22:52:00,Theatre A,INS-004,cardiac bypass,False,False,Sunday,22
+TRAY-022,2,speculum,speculum,fitted,2025-01-31 06:37:00,Theatre B,INS-007,appendectomy,False,False,Friday,6
+TRAY-016,1,retractor,retractor,fitted,2024-12-21 04:40:00,Theatre A,INS-010,c-section,False,False,Saturday,4
+TRAY-004,3,,clamp,empty,2025-02-05 12:38:00,Theatre A,INS-005,appendectomy,True,False,Wednesday,12
+TRAY-039,8,speculum,speculum,fitted,2025-01-22 19:09:00,Theatre B,INS-010,hip replacement,False,False,Wednesday,19
+TRAY-011,6,speculum,speculum,fitted,2024-12-09 07:24:00,Theatre D,INS-003,appendectomy,False,False,Monday,7
+TRAY-002,4,,tweezer,empty,2025-02-03 21:26:00,Theatre B,INS-010,appendectomy,True,False,Monday,21
+TRAY-040,10,,scalpel,empty,2025-02-07 16:48:00,Theatre A,INS-002,cardiac bypass,True,False,Friday,16
+TRAY-039,9,,scalpel,empty,2025-02-25 20:27:00,Theatre D,INS-006,appendectomy,True,False,Tuesday,20
+TRAY-028,4,suction tip,speculum,misfit,2025-01-14 18:51:00,Theatre A,INS-007,c-section,True,False,Tuesday,18
+TRAY-050,4,forceps,forceps,fitted,2025-02-08 13:16:00,Theatre B,INS-001,appendectomy,False,False,Saturday,13
+TRAY-037,9,forceps,forceps,fitted,2025-01-18 20:13:00,Theatre C,INS-007,hip replacement,False,False,Saturday,20
+TRAY-007,3,suction tip,suction tip,fitted,2025-01-02 08:54:00,Theatre D,INS-010,hip replacement,False,False,Thursday,8
+TRAY-040,5,speculum,suction tip,misfit,2025-02-09 17:30:00,Theatre B,INS-006,cardiac bypass,True,False,Sunday,17
+TRAY-020,10,speculum,needle holder,misfit,2024-12-18 21:07:00,Theatre B,INS-008,c-section,True,False,Wednesday,21
+TRAY-033,7,scalpel,needle holder,misfit,2024-12-21 12:40:00,Theatre A,INS-002,c-section,True,False,Saturday,12
+TRAY-039,7,forceps,forceps,fitted,2024-12-29 11:05:00,Theatre A,INS-007,cardiac bypass,False,False,Sunday,11
+TRAY-040,9,scalpel,clamp,misfit,2024-12-23 20:31:00,Theatre D,INS-001,c-section,True,False,Monday,20
+TRAY-034,5,scissors,scissors,fitted,2025-02-15 16:33:00,Theatre B,INS-010,c-section,False,False,Saturday,16
+TRAY-043,7,suction tip,suction tip,fitted,2025-02-05 00:47:00,Theatre A,INS-002,hip replacement,False,False,Wednesday,0
+TRAY-047,9,dilator,dilator,fitted,2025-01-05 07:38:00,Theatre B,INS-008,cardiac bypass,False,False,Sunday,7
+TRAY-037,1,clamp,clamp,misfit,2025-02-03 03:35:00,Theatre A,INS-009,hip replacement,False,False,Monday,3
+TRAY-022,2,dilator,tweezer,wrong,2025-02-12 08:44:00,Theatre D,INS-007,cardiac bypass,True,False,Wednesday,8
+TRAY-049,6,speculum,speculum,fitted,2025-02-14 00:30:00,Theatre A,INS-005,appendectomy,False,False,Friday,0
+TRAY-025,4,speculum,scissors,misfit,2025-01-15 16:34:00,Theatre A,INS-005,c-section,True,False,Wednesday,16
+TRAY-026,6,forceps,forceps,fitted,2024-12-23 15:20:00,Theatre C,INS-004,hip replacement,False,False,Monday,15
+TRAY-012,4,scissors,speculum,misfit,2024-12-31 08:13:00,Theatre B,INS-004,c-section,True,False,Tuesday,8
+TRAY-023,3,forceps,forceps,fitted,2024-12-11 21:42:00,Theatre D,INS-010,appendectomy,False,False,Wednesday,21
+TRAY-049,9,suction tip,scalpel,misfit,2025-02-18 10:31:00,Theatre C,INS-008,c-section,False,False,Tuesday,10
+TRAY-033,5,suction tip,suction tip,fitted,2025-02-12 04:03:00,Theatre D,INS-008,appendectomy,False,False,Wednesday,4
+TRAY-033,6,,suction tip,empty,2024-12-23 14:07:00,Theatre D,INS-006,appendectomy,True,False,Monday,14
+TRAY-014,7,dilator,dilator,fitted,2025-01-16 19:55:00,Theatre C,INS-003,hip replacement,False,False,Thursday,19
+TRAY-016,5,needle holder,speculum,wrong,2025-01-16 05:31:00,Theatre D,INS-004,cardiac bypass,True,False,Thursday,5
+TRAY-024,6,suction tip,suction tip,fitted,2024-12-24 18:08:00,Theatre B,INS-002,hip replacement,False,False,Tuesday,18
+TRAY-032,3,tweezer,tweezer,fitted,2025-01-10 15:19:00,Theatre C,INS-009,appendectomy,False,False,Friday,15
+TRAY-026,2,retractor,retractor,fitted,2025-01-02 15:53:00,Theatre A,INS-008,hip replacement,False,False,Thursday,15
+TRAY-017,6,needle holder,needle holder,fitted,2025-01-02 11:01:00,Theatre D,INS-002,hip replacement,False,False,Thursday,11
+TRAY-044,10,scissors,scissors,fitted,2025-02-22 20:34:00,Theatre B,INS-005,hip replacement,False,False,Saturday,20
+TRAY-021,9,tweezer,speculum,fitted,2024-12-11 12:39:00,Theatre C,INS-008,c-section,True,False,Wednesday,12
+TRAY-041,6,suction tip,suction tip,fitted,2025-02-12 12:54:00,Theatre A,INS-002,c-section,False,False,Wednesday,12
+TRAY-022,4,needle holder,needle holder,fitted,2025-01-07 22:17:00,Theatre D,INS-005,cardiac bypass,False,False,Tuesday,22
+TRAY-050,6,dilator,dilator,misfit,2025-01-27 13:10:00,Theatre B,INS-001,c-section,False,False,Monday,13
+TRAY-047,4,,clamp,empty,2025-02-28 23:05:00,Theatre B,INS-003,cardiac bypass,True,False,Friday,23
+TRAY-005,8,tweezer,tweezer,fitted,2025-01-20 16:48:00,Theatre A,INS-002,hip replacement,False,False,Monday,16
+TRAY-040,3,forceps,forceps,fitted,2025-01-19 09:14:00,Theatre B,INS-005,cardiac bypass,False,False,Sunday,9
+TRAY-041,3,retractor,retractor,fitted,2024-12-22 00:02:00,Theatre C,INS-006,cardiac bypass,False,False,Sunday,0
+TRAY-030,9,clamp,clamp,fitted,2024-12-18 22:34:00,Theatre B,INS-010,cardiac bypass,False,False,Wednesday,22
+TRAY-041,10,suction tip,suction tip,fitted,2025-02-20 17:19:00,Theatre C,INS-008,c-section,False,False,Thursday,17
+TRAY-006,8,clamp,clamp,fitted,2025-01-03 04:19:00,Theatre A,INS-001,c-section,False,False,Friday,4
+TRAY-023,5,speculum,speculum,fitted,2025-02-27 15:48:00,Theatre D,INS-005,appendectomy,False,False,Thursday,15
+TRAY-050,7,clamp,clamp,fitted,2024-12-01 17:23:00,,INS-007,cardiac bypass,False,False,Sunday,17
+TRAY-026,4,speculum,retractor,misfit,2025-01-18 07:16:00,Theatre A,INS-007,c-section,True,False,Saturday,7
+TRAY-040,5,clamp,clamp,fitted,2025-02-07 08:26:00,Theatre B,INS-002,c-section,False,False,Friday,8
+TRAY-009,5,forceps,forceps,fitted,2025-02-18 14:17:00,Theatre D,INS-004,hip replacement,False,False,Tuesday,14
+TRAY-002,3,forceps,scalpel,wrong,2024-12-24 03:18:00,Theatre C,INS-003,cardiac bypass,True,False,Tuesday,3
+TRAY-015,2,retractor,retractor,fitted,2024-12-28 10:26:00,Theatre C,INS-008,hip replacement,False,False,Saturday,10
+TRAY-030,1,needle holder,needle holder,fitted,2024-12-19 01:17:00,Theatre D,INS-002,cardiac bypass,False,False,Thursday,1
+TRAY-012,4,scalpel,clamp,misfit,2024-12-16 22:15:00,Theatre D,INS-008,c-section,True,False,Monday,22
+TRAY-003,4,forceps,speculum,misfit,2025-02-05 21:13:00,,INS-007,hip replacement,False,False,Wednesday,21
+TRAY-011,1,tweezer,tweezer,fitted,2025-01-02 15:40:00,Theatre C,INS-004,hip replacement,False,False,Thursday,15
+TRAY-004,4,forceps,forceps,fitted,2025-01-25 10:00:00,Theatre B,INS-005,appendectomy,False,False,Saturday,10
+TRAY-026,4,tweezer,scalpel,wrong,2025-02-27 19:09:00,Theatre C,INS-002,c-section,True,False,Thursday,19
+TRAY-006,10,,needle holder,empty,2025-02-19 01:03:00,Theatre C,INS-003,appendectomy,True,False,Wednesday,1
+TRAY-015,6,needle holder,tweezer,misfit,2025-01-26 23:12:00,Theatre A,INS-007,hip replacement,True,False,Sunday,23
+TRAY-017,1,dilator,speculum,misfit,2025-01-07 17:44:00,Theatre D,INS-004,c-section,True,False,Tuesday,17
+TRAY-021,8,,clamp,empty,2025-02-15 17:10:00,Theatre A,INS-009,c-section,True,False,Saturday,17
+TRAY-017,9,needle holder,needle holder,fitted,2025-02-20 16:24:00,Theatre B,INS-001,hip replacement,False,False,Thursday,16
+TRAY-050,10,scissors,scissors,fitted,2024-12-09 21:34:00,Theatre D,INS-004,cardiac bypass,False,False,Monday,21
+TRAY-050,9,retractor,retractor,fitted,2025-01-11 13:41:00,Theatre C,INS-002,appendectomy,False,False,Saturday,13
+TRAY-034,2,scissors,scalpel,misfit,2024-12-23 01:12:00,Theatre A,INS-008,c-section,True,False,Monday,1
+TRAY-037,7,speculum,speculum,fitted,2025-02-28 18:16:00,Theatre A,INS-006,c-section,False,False,Friday,18
+TRAY-039,2,,scalpel,empty,2024-12-27 20:31:00,Theatre A,INS-008,appendectomy,True,False,Friday,20
+TRAY-048,7,scalpel,needle holder,misfit,2025-02-17 08:33:00,Theatre A,INS-002,hip replacement,True,False,Monday,8
+TRAY-014,9,forceps,forceps,fitted,2024-12-30 17:24:00,Theatre B,INS-004,c-section,False,False,Monday,17
+TRAY-037,3,suction tip,tweezer,misfit,2024-12-14 20:36:00,Theatre C,INS-008,cardiac bypass,True,False,Saturday,20
+TRAY-011,3,tweezer,tweezer,fitted,2025-01-13 21:10:00,Theatre D,INS-006,hip replacement,False,False,Monday,21
+TRAY-036,6,needle holder,needle holder,fitted,2025-02-20 13:52:00,Theatre C,INS-010,c-section,False,False,Thursday,13
+TRAY-037,9,scissors,scissors,fitted,2025-02-09 23:16:00,Theatre C,INS-008,cardiac bypass,False,False,Sunday,23
+TRAY-026,1,forceps,scalpel,wrong,2025-02-05 04:56:00,Theatre C,INS-001,hip replacement,False,False,Wednesday,4
+TRAY-014,6,needle holder,scalpel,misfit,2025-02-09 16:35:00,Theatre B,INS-002,appendectomy,True,False,Sunday,16
+TRAY-010,3,clamp,clamp,fitted,2025-02-13 07:14:00,Theatre C,INS-005,appendectomy,False,False,Thursday,7
+TRAY-037,7,,dilator,empty,2024-12-10 23:20:00,Theatre D,INS-003,cardiac bypass,True,False,Tuesday,23
+TRAY-045,10,forceps,forceps,fitted,2025-01-08 01:46:00,Theatre D,INS-002,appendectomy,False,False,Wednesday,1
+TRAY-050,6,,needle holder,empty,2025-01-25 13:59:00,Theatre A,INS-004,appendectomy,True,False,Saturday,13
+TRAY-041,7,scalpel,scalpel,fitted,2024-12-06 10:34:00,Theatre B,INS-006,c-section,False,False,Friday,10
+TRAY-010,1,dilator,suction tip,wrong,2024-12-12 07:27:00,Theatre C,INS-007,c-section,True,False,Thursday,7
+TRAY-006,8,tweezer,dilator,misfit,2025-01-21 08:05:00,Theatre D,INS-009,cardiac bypass,True,False,Tuesday,8
+TRAY-009,3,speculum,speculum,fitted,2025-02-01 12:41:00,Theatre B,INS-009,c-section,False,False,Saturday,12
+TRAY-016,2,suction tip,clamp,misfit,2025-02-26 18:05:00,Theatre A,INS-007,cardiac bypass,True,False,Wednesday,18
+TRAY-013,6,needle holder,needle holder,fitted,2024-12-04 09:10:00,Theatre C,INS-010,cardiac bypass,False,False,Wednesday,9
+TRAY-040,3,speculum,speculum,fitted,2024-12-30 06:43:00,Theatre C,INS-003,appendectomy,False,False,Monday,6
+TRAY-008,1,,scissors,empty,2024-12-19 09:00:00,Theatre C,INS-002,hip replacement,True,False,Thursday,9
+TRAY-002,6,clamp,scissors,misfit,2024-12-27 17:33:00,Theatre C,INS-009,cardiac bypass,True,False,Friday,17
+TRAY-010,1,suction tip,suction tip,fitted,2025-02-23 16:02:00,Theatre C,INS-003,appendectomy,False,False,Sunday,16
+TRAY-019,4,dilator,dilator,fitted,2025-01-29 20:00:00,Theatre A,INS-007,hip replacement,False,False,Wednesday,20
+TRAY-043,6,forceps,forceps,fitted,2025-02-22 12:14:00,Theatre D,INS-009,appendectomy,False,False,Saturday,12
+TRAY-021,8,dilator,dilator,fitted,2024-12-24 06:32:00,Theatre D,INS-009,appendectomy,False,False,Tuesday,6
+TRAY-003,4,tweezer,tweezer,fitted,2025-02-01 12:47:00,Theatre B,INS-001,hip replacement,False,False,Saturday,12
+TRAY-044,6,needle holder,needle holder,fitted,2024-12-31 16:17:00,Theatre A,INS-005,cardiac bypass,False,False,Tuesday,16
+TRAY-002,9,clamp,clamp,,2025-01-13 12:42:00,Theatre B,INS-002,cardiac bypass,False,False,Monday,12
+TRAY-034,10,scissors,scissors,fitted,2025-02-12 04:27:00,Theatre C,INS-010,hip replacement,False,False,Wednesday,4
+TRAY-029,9,retractor,retractor,fitted,2024-12-18 18:34:00,Theatre B,INS-003,hip replacement,False,False,Wednesday,18
+TRAY-045,9,retractor,retractor,fitted,2024-12-19 20:59:00,Theatre B,INS-006,appendectomy,False,False,Thursday,20
+TRAY-036,9,forceps,forceps,fitted,2024-12-19 23:01:00,Theatre C,INS-007,cardiac bypass,False,False,Thursday,23
+TRAY-020,8,clamp,clamp,fitted,2024-12-25 03:08:00,Theatre B,INS-001,hip replacement,False,False,Wednesday,3
+TRAY-039,10,dilator,dilator,fitted,2024-12-30 07:43:00,Theatre A,INS-006,appendectomy,False,False,Monday,7
+TRAY-045,8,retractor,retractor,fitted,2025-02-16 15:45:00,Theatre C,INS-003,cardiac bypass,False,False,Sunday,15
+TRAY-032,8,retractor,retractor,fitted,2024-12-29 01:26:00,Theatre A,INS-005,cardiac bypass,False,False,Sunday,1
+TRAY-015,4,scissors,scissors,fitted,2025-01-26 19:31:00,Theatre C,INS-008,c-section,False,False,Sunday,19
+TRAY-028,7,scalpel,scalpel,misfit,2025-01-18 23:20:00,Theatre D,INS-010,appendectomy,False,False,Saturday,23
+TRAY-034,2,speculum,speculum,fitted,2024-12-06 07:33:00,Theatre D,INS-001,cardiac bypass,False,False,Friday,7
+TRAY-034,1,scissors,scissors,fitted,2025-01-20 09:49:00,Theatre C,INS-008,c-section,False,False,Monday,9
+TRAY-028,5,,dilator,empty,2025-02-27 16:57:00,Theatre B,INS-008,cardiac bypass,True,False,Thursday,16
+TRAY-033,2,dilator,retractor,misfit,2024-12-18 12:26:00,Theatre C,INS-008,appendectomy,True,False,Wednesday,12
+TRAY-038,4,speculum,speculum,fitted,2025-01-11 22:41:00,Theatre B,INS-002,appendectomy,False,False,Saturday,22
+TRAY-008,8,needle holder,needle holder,fitted,2025-03-01 12:46:00,Theatre B,INS-007,cardiac bypass,False,False,Saturday,12
+TRAY-003,3,needle holder,needle holder,fitted,2025-02-23 04:10:00,Theatre B,INS-003,appendectomy,False,False,Sunday,4
+TRAY-027,5,tweezer,clamp,misfit,2025-01-06 20:11:00,Theatre A,INS-003,c-section,True,False,Monday,20
+TRAY-049,5,scalpel,scalpel,fitted,2025-02-02 17:51:00,Theatre A,INS-010,cardiac bypass,False,False,Sunday,17
+TRAY-016,4,dilator,dilator,fitted,2025-01-28 13:28:00,Theatre A,INS-010,appendectomy,False,False,Tuesday,13
+TRAY-016,9,clamp,clamp,fitted,2025-02-10 06:03:00,Theatre B,INS-003,appendectomy,False,False,Monday,6
+TRAY-042,6,scalpel,scalpel,fitted,2024-12-05 21:36:00,Theatre C,INS-006,appendectomy,False,False,Thursday,21
+TRAY-004,2,retractor,suction tip,wrong,2025-02-25 09:39:00,Theatre B,INS-008,hip replacement,False,False,Tuesday,9
+TRAY-006,5,needle holder,needle holder,fitted,2025-01-18 02:48:00,Theatre D,INS-009,appendectomy,False,False,Saturday,2
+TRAY-019,8,retractor,retractor,fitted,2025-01-05 10:33:00,Theatre D,INS-009,c-section,False,False,Sunday,10
+TRAY-045,4,dilator,dilator,fitted,2025-02-12 23:40:00,Theatre A,INS-008,hip replacement,False,False,Wednesday,23
+TRAY-028,10,needle holder,needle holder,fitted,2025-02-12 19:22:00,Theatre B,INS-010,cardiac bypass,False,False,Wednesday,19
+TRAY-034,8,scissors,speculum,misfit,2025-03-01 09:12:00,Theatre A,INS-002,appendectomy,True,False,Saturday,9
+TRAY-008,4,suction tip,dilator,wrong,2024-12-06 10:22:00,Theatre B,INS-001,c-section,True,False,Friday,10
+TRAY-017,2,clamp,clamp,fitted,2025-02-09 10:49:00,Theatre A,INS-002,hip replacement,False,False,Sunday,10
+TRAY-022,7,dilator,dilator,fitted,2024-12-04 05:12:00,Theatre C,INS-006,cardiac bypass,False,False,Wednesday,5
+TRAY-031,1,retractor,retractor,fitted,2025-02-19 14:57:00,Theatre C,INS-008,cardiac bypass,False,False,Wednesday,14
+TRAY-048,1,tweezer,tweezer,fitted,2025-02-25 10:35:00,Theatre A,INS-004,hip replacement,False,False,Tuesday,10
+TRAY-023,2,retractor,retractor,fitted,2024-12-04 10:24:00,Theatre B,INS-010,cardiac bypass,False,False,Wednesday,10
+TRAY-012,10,,forceps,empty,2025-01-09 22:54:00,Theatre C,INS-001,hip replacement,True,False,Thursday,22
+TRAY-032,4,needle holder,needle holder,fitted,2025-01-08 06:33:00,Theatre C,INS-003,appendectomy,False,False,Wednesday,6
+TRAY-024,1,,scissors,empty,2025-01-26 16:01:00,Theatre D,INS-009,c-section,True,False,Sunday,16
+TRAY-031,9,retractor,clamp,misfit,2024-12-13 16:43:00,Theatre B,INS-004,appendectomy,True,False,Friday,16
+TRAY-046,9,forceps,forceps,fitted,2024-12-06 21:54:00,Theatre A,INS-006,cardiac bypass,False,False,Friday,21
+TRAY-003,2,clamp,tweezer,fitted,2024-12-03 18:48:00,Theatre C,INS-004,hip replacement,True,False,Tuesday,18
+TRAY-019,5,tweezer,tweezer,fitted,2025-01-26 21:07:00,Theatre C,INS-003,c-section,False,False,Sunday,21
+TRAY-018,2,dilator,scalpel,wrong,2025-02-04 03:13:00,Theatre C,INS-009,hip replacement,True,False,Tuesday,3
+TRAY-004,3,scalpel,scalpel,fitted,2025-02-25 01:06:00,Theatre D,INS-001,appendectomy,False,False,Tuesday,1
+TRAY-028,7,tweezer,retractor,fitted,2025-02-17 11:19:00,Theatre C,INS-004,appendectomy,False,False,Monday,11
+TRAY-049,8,dilator,dilator,fitted,2025-02-28 14:06:00,Theatre D,INS-005,cardiac bypass,False,False,Friday,14
+TRAY-045,6,needle holder,needle holder,fitted,2024-12-04 02:30:00,Theatre A,INS-006,cardiac bypass,False,False,Wednesday,2
+TRAY-030,3,retractor,clamp,misfit,2025-02-04 03:25:00,Theatre A,INS-006,appendectomy,True,False,Tuesday,3
+TRAY-035,8,suction tip,suction tip,fitted,2024-12-31 19:15:00,Theatre B,INS-008,cardiac bypass,False,False,Tuesday,19
+TRAY-005,6,speculum,scissors,misfit,2025-01-25 18:50:00,Theatre C,INS-009,c-section,True,False,Saturday,18
+TRAY-043,2,forceps,dilator,misfit,2025-02-14 19:29:00,Theatre C,INS-009,appendectomy,True,False,Friday,19
+TRAY-012,5,suction tip,suction tip,fitted,2024-12-14 21:52:00,Theatre D,INS-006,cardiac bypass,False,False,Saturday,21
+TRAY-042,1,forceps,forceps,fitted,2024-12-18 18:57:00,Theatre A,INS-003,c-section,False,False,Wednesday,18
+TRAY-029,9,clamp,clamp,fitted,2025-02-12 14:12:00,Theatre B,INS-006,hip replacement,False,False,Wednesday,14
+TRAY-037,5,needle holder,suction tip,misfit,2024-12-12 18:00:00,Theatre D,INS-003,hip replacement,True,False,Thursday,18
+TRAY-036,1,suction tip,scalpel,misfit,2024-12-15 09:55:00,Theatre A,INS-004,cardiac bypass,True,False,Sunday,9
+TRAY-026,6,suction tip,suction tip,fitted,2025-01-25 17:13:00,Theatre B,INS-008,c-section,False,False,Saturday,17
+TRAY-013,9,needle holder,suction tip,misfit,2025-01-23 04:18:00,Theatre B,INS-003,appendectomy,True,False,Thursday,4
+TRAY-002,3,speculum,speculum,fitted,2024-12-18 02:08:00,Theatre D,INS-008,cardiac bypass,False,False,Wednesday,2
+TRAY-040,3,speculum,speculum,fitted,2025-02-09 14:24:00,Theatre C,INS-004,c-section,False,False,Sunday,14
+TRAY-028,10,scalpel,scalpel,fitted,2024-12-31 22:32:00,Theatre C,INS-007,hip replacement,False,False,Tuesday,22
+TRAY-003,1,dilator,dilator,fitted,2025-01-17 03:37:00,Theatre D,INS-002,c-section,False,False,Friday,3
+TRAY-047,9,clamp,clamp,fitted,2024-12-11 16:56:00,,INS-004,cardiac bypass,False,False,Wednesday,16
+TRAY-041,2,clamp,tweezer,misfit,2025-02-17 01:57:00,Theatre C,INS-009,appendectomy,True,False,Monday,1
+TRAY-033,8,suction tip,dilator,misfit,2025-01-15 09:18:00,Theatre B,INS-001,hip replacement,True,False,Wednesday,9
+TRAY-037,5,scalpel,scalpel,fitted,2025-02-13 05:36:00,Theatre A,INS-005,appendectomy,False,False,Thursday,5
+TRAY-019,8,forceps,forceps,fitted,2024-12-10 08:16:00,Theatre B,INS-010,hip replacement,False,False,Tuesday,8
+TRAY-018,5,scissors,scalpel,misfit,2025-02-14 23:09:00,Theatre D,INS-006,c-section,True,False,Friday,23
+TRAY-045,4,speculum,speculum,fitted,2025-02-06 01:21:00,Theatre A,INS-003,c-section,False,False,Thursday,1
+TRAY-032,7,suction tip,suction tip,fitted,2025-01-26 23:40:00,Theatre B,INS-004,hip replacement,False,False,Sunday,23
+TRAY-004,5,forceps,forceps,fitted,2025-01-29 12:30:00,Theatre C,INS-008,c-section,False,False,Wednesday,12
+TRAY-025,7,speculum,speculum,fitted,2025-02-06 13:00:00,Theatre C,INS-008,cardiac bypass,False,False,Thursday,13
+TRAY-044,6,tweezer,tweezer,fitted,2024-12-06 03:58:00,Theatre C,INS-007,hip replacement,False,False,Friday,3
+TRAY-022,5,needle holder,clamp,misfit,2025-02-22 18:25:00,Theatre D,INS-004,c-section,True,False,Saturday,18
+TRAY-044,3,needle holder,needle holder,fitted,2025-02-25 00:53:00,Theatre A,INS-001,cardiac bypass,False,False,Tuesday,0
+TRAY-007,9,forceps,forceps,fitted,2025-01-14 07:46:00,Theatre C,INS-005,c-section,False,False,Tuesday,7
+TRAY-003,1,dilator,dilator,fitted,2025-02-15 21:57:00,Theatre B,INS-010,appendectomy,False,False,Saturday,21
+TRAY-046,2,,forceps,empty,2024-12-17 12:42:00,Theatre B,INS-002,c-section,True,False,Tuesday,12
+TRAY-030,2,,speculum,empty,2025-01-05 13:44:00,Theatre C,INS-005,c-section,True,False,Sunday,13
+TRAY-018,1,suction tip,suction tip,fitted,2024-12-08 08:52:00,Theatre C,INS-003,cardiac bypass,False,False,Sunday,8
+TRAY-005,8,scissors,scissors,fitted,2024-12-23 20:31:00,Theatre A,INS-003,cardiac bypass,False,False,Monday,20
+TRAY-014,10,,forceps,empty,2025-01-03 03:02:00,Theatre A,INS-002,hip replacement,True,False,Friday,3
+TRAY-002,8,retractor,retractor,fitted,2024-12-01 01:42:00,Theatre D,INS-005,c-section,False,False,Sunday,1
+TRAY-045,6,suction tip,suction tip,fitted,2025-02-04 22:49:00,Theatre D,INS-008,cardiac bypass,False,False,Tuesday,22
+TRAY-026,2,tweezer,tweezer,fitted,2025-01-19 22:52:00,Theatre D,INS-002,hip replacement,False,False,Sunday,22
+TRAY-022,5,suction tip,suction tip,fitted,2025-02-21 02:23:00,Theatre C,INS-002,cardiac bypass,False,False,Friday,2
+TRAY-049,5,scissors,scissors,fitted,2024-12-06 12:42:00,Theatre B,INS-005,cardiac bypass,False,False,Friday,12
+TRAY-007,6,speculum,speculum,fitted,2025-02-19 14:47:00,Theatre B,INS-003,appendectomy,False,False,Wednesday,14
+TRAY-013,1,dilator,dilator,fitted,2025-01-19 02:50:00,Theatre C,INS-008,cardiac bypass,False,False,Sunday,2
+TRAY-002,1,needle holder,needle holder,fitted,2024-12-06 12:07:00,Theatre B,INS-009,cardiac bypass,False,False,Friday,12
+TRAY-044,9,clamp,retractor,misfit,2024-12-10 01:47:00,Theatre B,INS-008,appendectomy,True,False,Tuesday,1
+TRAY-040,1,retractor,scissors,misfit,2024-12-02 05:40:00,Theatre A,INS-005,appendectomy,True,False,Monday,5
+TRAY-011,10,retractor,forceps,misfit,2024-12-15 15:38:00,Theatre B,INS-002,c-section,True,False,Sunday,15
+TRAY-048,7,needle holder,needle holder,fitted,2025-02-26 18:34:00,Theatre B,INS-006,c-section,False,False,Wednesday,18
+TRAY-049,1,dilator,dilator,fitted,2024-12-09 03:17:00,Theatre B,INS-007,c-section,False,False,Monday,3
+TRAY-045,6,tweezer,tweezer,fitted,2025-01-01 18:02:00,Theatre B,INS-002,cardiac bypass,False,False,Wednesday,18
+TRAY-050,3,,scalpel,empty,2024-12-11 00:00:00,,INS-002,hip replacement,True,False,Wednesday,0
+TRAY-050,8,retractor,retractor,fitted,2025-02-20 08:33:00,Theatre D,INS-007,c-section,False,False,Thursday,8
+TRAY-012,10,scalpel,scalpel,fitted,2025-02-02 19:05:00,Theatre C,INS-006,cardiac bypass,False,False,Sunday,19
+TRAY-001,9,scissors,scissors,fitted,2025-02-06 03:39:00,Theatre C,INS-009,c-section,False,False,Thursday,3
+TRAY-030,4,clamp,clamp,fitted,2024-12-15 04:43:00,Theatre D,INS-008,c-section,False,False,Sunday,4
+TRAY-011,1,scalpel,scalpel,fitted,2025-01-06 06:27:00,Theatre C,INS-006,cardiac bypass,False,False,Monday,6
+TRAY-003,2,,scalpel,empty,2024-12-23 05:50:00,Theatre A,INS-008,appendectomy,True,False,Monday,5
+TRAY-016,8,dilator,dilator,fitted,2025-01-23 06:47:00,Theatre C,INS-004,appendectomy,False,False,Thursday,6
+TRAY-021,4,forceps,forceps,fitted,2025-01-22 06:24:00,Theatre B,INS-002,cardiac bypass,False,False,Wednesday,6
+TRAY-038,8,,scalpel,empty,2024-12-19 06:59:00,Theatre D,INS-003,cardiac bypass,True,False,Thursday,6
+TRAY-030,4,scissors,needle holder,wrong,2025-01-12 04:02:00,Theatre A,INS-005,c-section,True,False,Sunday,4
+TRAY-030,8,suction tip,suction tip,fitted,2025-01-13 07:56:00,Theatre C,INS-010,c-section,False,False,Monday,7
+TRAY-041,10,retractor,retractor,fitted,2025-02-09 07:05:00,Theatre D,INS-009,cardiac bypass,False,False,Sunday,7
+TRAY-014,10,clamp,speculum,misfit,2024-12-02 23:27:00,Theatre B,INS-004,hip replacement,True,False,Monday,23
+TRAY-015,10,,retractor,empty,2024-12-01 13:02:00,Theatre A,INS-008,appendectomy,True,False,Sunday,13
+TRAY-026,8,forceps,forceps,fitted,2024-12-31 02:35:00,Theatre A,INS-007,c-section,False,False,Tuesday,2
+TRAY-009,6,clamp,clamp,fitted,2024-12-12 00:30:00,Theatre C,INS-003,cardiac bypass,False,False,Thursday,0
+TRAY-037,10,tweezer,scalpel,wrong,2024-12-18 22:25:00,Theatre B,INS-006,cardiac bypass,True,False,Wednesday,22
+TRAY-001,2,,suction tip,empty,2025-01-12 16:02:00,,INS-007,hip replacement,True,False,Sunday,16
+TRAY-040,9,forceps,dilator,misfit,2025-02-18 10:47:00,Theatre A,INS-009,hip replacement,True,False,Tuesday,10
+TRAY-008,7,needle holder,needle holder,fitted,2024-12-06 11:23:00,Theatre B,INS-009,appendectomy,False,False,Friday,11
+TRAY-036,4,clamp,retractor,wrong,2025-02-08 03:41:00,Theatre D,INS-010,c-section,True,False,Saturday,3
+TRAY-049,4,needle holder,needle holder,fitted,2025-01-04 16:43:00,Theatre D,INS-005,appendectomy,False,False,Saturday,16
+TRAY-005,6,needle holder,needle holder,fitted,2025-02-03 16:53:00,Theatre A,INS-008,hip replacement,False,False,Monday,16
+TRAY-029,10,forceps,needle holder,misfit,2024-12-25 14:05:00,Theatre A,INS-007,c-section,True,False,Wednesday,14
+TRAY-005,2,retractor,retractor,,2025-02-28 04:31:00,Theatre B,INS-004,appendectomy,False,False,Friday,4
+TRAY-019,7,,tweezer,empty,2025-01-30 11:26:00,Theatre D,INS-001,hip replacement,True,False,Thursday,11
+TRAY-002,4,tweezer,tweezer,fitted,2025-01-22 18:21:00,Theatre C,INS-008,cardiac bypass,False,False,Wednesday,18
+TRAY-030,5,dilator,dilator,fitted,2025-01-09 05:50:00,Theatre C,INS-004,cardiac bypass,False,False,Thursday,5
+TRAY-024,5,scalpel,scalpel,fitted,2025-01-06 14:10:00,Theatre B,INS-009,hip replacement,False,False,Monday,14
+TRAY-012,3,retractor,retractor,fitted,2024-12-15 01:20:00,Theatre B,INS-008,hip replacement,False,False,Sunday,1
+TRAY-024,3,scissors,scissors,fitted,2024-12-05 21:20:00,Theatre C,INS-003,hip replacement,False,False,Thursday,21
+TRAY-029,9,retractor,retractor,,2024-12-16 00:25:00,Theatre D,INS-003,cardiac bypass,False,False,Monday,0
+TRAY-021,3,dilator,scalpel,wrong,2025-02-03 10:41:00,Theatre C,INS-008,hip replacement,False,False,Monday,10
+TRAY-049,10,tweezer,retractor,misfit,2025-01-13 22:07:00,Theatre D,INS-001,c-section,True,False,Monday,22
+TRAY-008,5,scalpel,scalpel,fitted,2024-12-29 14:22:00,Theatre A,INS-006,appendectomy,False,False,Sunday,14
+TRAY-039,4,dilator,dilator,fitted,2025-01-05 06:01:00,Theatre A,INS-009,cardiac bypass,False,False,Sunday,6
+TRAY-044,2,tweezer,tweezer,fitted,2025-02-01 10:38:00,Theatre A,INS-006,cardiac bypass,False,False,Saturday,10
+TRAY-010,7,needle holder,needle holder,fitted,2024-12-02 09:22:00,Theatre C,INS-005,cardiac bypass,False,False,Monday,9
+TRAY-036,2,tweezer,scissors,misfit,2025-01-23 14:18:00,Theatre B,INS-007,cardiac bypass,True,False,Thursday,14
+TRAY-038,10,forceps,forceps,fitted,2025-01-08 15:55:00,Theatre C,INS-002,cardiac bypass,False,False,Wednesday,15
+TRAY-006,1,suction tip,suction tip,fitted,2025-01-04 13:11:00,Theatre D,INS-010,c-section,False,False,Saturday,13
+TRAY-013,3,suction tip,suction tip,fitted,2025-02-01 01:52:00,Theatre C,INS-010,hip replacement,False,False,Saturday,1
+TRAY-032,9,speculum,speculum,fitted,2024-12-01 04:16:00,Theatre C,INS-008,appendectomy,False,False,Sunday,4
+TRAY-042,5,suction tip,suction tip,fitted,2025-02-27 20:15:00,Theatre A,INS-002,hip replacement,False,False,Thursday,20
+TRAY-032,2,speculum,dilator,misfit,2025-02-11 13:55:00,Theatre C,INS-008,appendectomy,True,False,Tuesday,13
+TRAY-047,10,scissors,scalpel,misfit,2025-02-13 01:09:00,Theatre C,INS-008,c-section,True,False,Thursday,1
+TRAY-004,5,needle holder,needle holder,fitted,2025-01-15 01:18:00,Theatre C,INS-009,appendectomy,False,False,Wednesday,1
+TRAY-033,4,scissors,retractor,misfit,2025-02-08 10:55:00,Theatre C,INS-005,hip replacement,True,False,Saturday,10
+TRAY-045,6,forceps,forceps,fitted,2025-01-15 04:00:00,Theatre B,INS-009,hip replacement,False,False,Wednesday,4
+TRAY-024,8,suction tip,suction tip,fitted,2024-12-21 03:13:00,Theatre B,INS-009,c-section,False,False,Saturday,3
+TRAY-013,9,dilator,dilator,fitted,2025-02-06 17:45:00,Theatre A,INS-007,cardiac bypass,False,False,Thursday,17
+TRAY-005,2,,retractor,empty,2025-01-31 11:19:00,Theatre C,INS-003,cardiac bypass,True,False,Friday,11
+TRAY-039,9,needle holder,needle holder,fitted,2025-01-08 00:47:00,Theatre A,INS-004,c-section,False,False,Wednesday,0
+TRAY-045,3,scissors,scissors,fitted,2024-12-27 04:05:00,Theatre D,INS-002,appendectomy,False,False,Friday,4
+TRAY-002,8,suction tip,suction tip,fitted,2024-12-14 01:50:00,Theatre A,INS-008,appendectomy,False,False,Saturday,1
+TRAY-017,1,forceps,forceps,fitted,2024-12-02 03:50:00,Theatre A,INS-010,c-section,False,False,Monday,3
+TRAY-038,4,retractor,retractor,fitted,2024-12-04 02:09:00,Theatre C,INS-010,hip replacement,False,False,Wednesday,2
+TRAY-023,3,scissors,tweezer,misfit,2025-02-03 18:04:00,Theatre A,INS-010,appendectomy,True,False,Monday,18
+TRAY-046,4,clamp,clamp,fitted,2025-02-07 00:46:00,Theatre A,INS-004,cardiac bypass,False,False,Friday,0
+TRAY-024,10,retractor,retractor,misfit,2024-12-14 05:53:00,Theatre C,INS-007,cardiac bypass,False,False,Saturday,5
+TRAY-014,9,scissors,scissors,fitted,2025-01-10 03:29:00,Theatre A,INS-009,c-section,False,False,Friday,3
+TRAY-032,6,clamp,clamp,fitted,2024-12-06 02:20:00,Theatre D,INS-002,cardiac bypass,False,False,Friday,2
+TRAY-019,8,speculum,dilator,misfit,2024-12-29 17:26:00,Theatre C,INS-007,c-section,True,False,Sunday,17
+TRAY-031,6,retractor,retractor,fitted,2025-02-25 15:43:00,Theatre A,INS-007,cardiac bypass,False,False,Tuesday,15
+TRAY-034,2,forceps,forceps,misfit,2025-01-21 22:37:00,Theatre A,INS-003,appendectomy,False,False,Tuesday,22
+TRAY-024,4,needle holder,needle holder,fitted,2025-01-21 03:14:00,Theatre D,INS-008,hip replacement,False,False,Tuesday,3
+TRAY-049,10,dilator,dilator,fitted,2025-02-21 12:22:00,Theatre D,INS-010,cardiac bypass,False,False,Friday,12
+TRAY-032,9,clamp,clamp,fitted,2025-01-28 03:07:00,Theatre C,INS-008,cardiac bypass,False,False,Tuesday,3
+TRAY-015,3,scalpel,scalpel,,2024-12-07 02:31:00,Theatre A,INS-003,cardiac bypass,False,False,Saturday,2
+TRAY-039,6,retractor,retractor,fitted,2025-02-18 03:48:00,Theatre A,INS-009,cardiac bypass,False,False,Tuesday,3
+TRAY-030,4,clamp,clamp,fitted,2025-02-01 16:16:00,Theatre C,INS-009,appendectomy,False,False,Saturday,16
+TRAY-049,1,,suction tip,empty,2024-12-16 12:28:00,Theatre C,INS-007,cardiac bypass,True,False,Monday,12
+TRAY-003,3,tweezer,tweezer,fitted,2025-01-08 22:10:00,Theatre D,INS-007,c-section,False,False,Wednesday,22
+TRAY-020,7,tweezer,speculum,fitted,2025-02-23 17:43:00,Theatre D,INS-008,c-section,True,False,Sunday,17
+TRAY-026,5,speculum,speculum,fitted,2025-01-18 19:43:00,Theatre C,INS-005,hip replacement,False,False,Saturday,19
+TRAY-004,1,dilator,dilator,fitted,2025-01-16 11:51:00,Theatre A,INS-006,cardiac bypass,False,False,Thursday,11
+TRAY-007,7,speculum,needle holder,wrong,2025-01-14 01:42:00,,INS-004,c-section,True,False,Tuesday,1
+TRAY-038,2,,forceps,,2024-12-15 10:10:00,Theatre A,INS-009,hip replacement,True,False,Sunday,10
+TRAY-043,7,dilator,dilator,fitted,2025-01-23 08:01:00,Theatre D,INS-010,appendectomy,False,False,Thursday,8
+TRAY-021,7,dilator,dilator,fitted,2025-02-12 03:51:00,,INS-002,c-section,False,False,Wednesday,3
+TRAY-022,8,needle holder,tweezer,misfit,2024-12-22 19:19:00,Theatre C,INS-007,c-section,True,False,Sunday,19
+TRAY-005,9,scissors,scissors,fitted,2024-12-07 09:36:00,Theatre D,INS-004,appendectomy,False,False,Saturday,9
+TRAY-046,10,forceps,forceps,fitted,2025-01-04 02:36:00,Theatre D,INS-007,c-section,False,False,Saturday,2
+TRAY-023,2,clamp,clamp,fitted,2025-01-08 13:42:00,Theatre C,INS-004,cardiac bypass,False,False,Wednesday,13
+TRAY-026,5,dilator,dilator,fitted,2025-02-24 17:11:00,Theatre A,INS-009,c-section,False,False,Monday,17
+TRAY-037,8,scissors,scissors,fitted,2025-01-29 08:59:00,Theatre D,INS-010,appendectomy,False,False,Wednesday,8
+TRAY-034,4,needle holder,needle holder,fitted,2024-12-31 04:47:00,Theatre C,INS-007,cardiac bypass,False,False,Tuesday,4
+TRAY-021,2,needle holder,scissors,misfit,2025-01-06 20:10:00,Theatre C,INS-010,c-section,True,False,Monday,20
+TRAY-008,3,scissors,scissors,fitted,2025-01-09 14:31:00,Theatre D,INS-007,appendectomy,False,False,Thursday,14
+TRAY-013,3,clamp,clamp,fitted,2025-01-03 08:42:00,Theatre B,INS-001,cardiac bypass,False,False,Friday,8
+TRAY-002,1,forceps,forceps,fitted,2025-01-08 02:57:00,Theatre D,INS-006,appendectomy,False,False,Wednesday,2
+TRAY-026,3,scissors,scissors,misfit,2025-02-03 03:33:00,Theatre C,INS-008,appendectomy,False,False,Monday,3
+TRAY-016,10,suction tip,forceps,misfit,2025-01-12 18:47:00,Theatre D,INS-004,cardiac bypass,True,False,Sunday,18
+TRAY-007,3,tweezer,scissors,wrong,2025-01-22 08:55:00,Theatre A,INS-008,hip replacement,True,False,Wednesday,8
+TRAY-008,6,tweezer,tweezer,fitted,2025-02-26 07:17:00,Theatre B,INS-006,cardiac bypass,False,False,Wednesday,7
+TRAY-046,6,clamp,clamp,fitted,2025-02-16 01:53:00,Theatre A,INS-004,hip replacement,False,False,Sunday,1
+TRAY-036,7,clamp,clamp,fitted,2025-02-28 11:57:00,Theatre A,INS-009,c-section,False,False,Friday,11
+TRAY-029,7,,scalpel,empty,2025-01-20 08:19:00,Theatre A,INS-004,hip replacement,True,False,Monday,8
+TRAY-011,8,,needle holder,empty,2025-02-21 13:50:00,Theatre A,INS-005,appendectomy,True,False,Friday,13
+TRAY-032,8,,suction tip,empty,2025-01-12 22:27:00,Theatre A,INS-003,hip replacement,True,False,Sunday,22
+TRAY-023,7,tweezer,dilator,misfit,2025-01-11 14:44:00,Theatre A,INS-001,c-section,True,False,Saturday,14
+TRAY-042,3,scalpel,scalpel,fitted,2025-02-19 09:20:00,Theatre A,INS-002,c-section,False,False,Wednesday,9
+TRAY-016,9,speculum,retractor,misfit,2025-01-10 14:30:00,Theatre B,INS-005,c-section,True,False,Friday,14
+TRAY-021,5,scissors,scissors,fitted,2025-01-17 05:25:00,Theatre D,INS-010,c-section,False,False,Friday,5
+TRAY-002,1,tweezer,tweezer,fitted,2025-02-19 07:58:00,Theatre A,INS-008,c-section,False,False,Wednesday,7
+TRAY-017,3,scalpel,scalpel,fitted,2025-01-24 19:16:00,Theatre B,INS-002,hip replacement,False,False,Friday,19
+TRAY-011,10,forceps,forceps,fitted,2025-02-06 13:49:00,Theatre D,INS-008,appendectomy,False,False,Thursday,13
+TRAY-015,4,,scissors,empty,2025-01-04 09:47:00,Theatre D,INS-007,c-section,True,False,Saturday,9
+TRAY-014,10,needle holder,scissors,wrong,2025-02-25 06:26:00,Theatre B,INS-007,c-section,True,False,Tuesday,6
+TRAY-017,4,dilator,dilator,fitted,2025-01-01 11:37:00,Theatre D,INS-002,appendectomy,False,False,Wednesday,11
+TRAY-031,3,speculum,needle holder,wrong,2025-02-26 06:45:00,Theatre D,INS-007,hip replacement,True,False,Wednesday,6
+TRAY-036,1,scalpel,scalpel,fitted,2024-12-31 15:58:00,Theatre C,INS-010,appendectomy,False,False,Tuesday,15
+TRAY-001,5,tweezer,tweezer,fitted,2025-01-08 12:42:00,Theatre C,INS-003,appendectomy,False,False,Wednesday,12
+TRAY-038,3,clamp,clamp,fitted,2025-02-02 10:56:00,Theatre D,INS-003,appendectomy,False,False,Sunday,10
+TRAY-021,9,suction tip,suction tip,fitted,2024-12-15 10:02:00,Theatre B,INS-008,hip replacement,False,False,Sunday,10
+TRAY-048,6,suction tip,suction tip,fitted,2025-01-03 19:53:00,Theatre C,INS-009,hip replacement,False,False,Friday,19
+TRAY-028,3,tweezer,needle holder,misfit,2024-12-20 17:54:00,Theatre D,INS-001,c-section,True,False,Friday,17
+TRAY-015,3,scalpel,scalpel,fitted,2024-12-21 22:29:00,Theatre D,INS-002,cardiac bypass,False,False,Saturday,22
+TRAY-003,8,dilator,needle holder,wrong,2025-02-01 14:31:00,Theatre A,INS-003,appendectomy,True,False,Saturday,14
+TRAY-014,5,dilator,retractor,misfit,2025-01-04 18:57:00,Theatre B,INS-010,appendectomy,True,False,Saturday,18
+TRAY-037,3,,suction tip,empty,2025-01-01 15:43:00,Theatre A,INS-006,appendectomy,True,False,Wednesday,15
+TRAY-044,2,suction tip,suction tip,fitted,2024-12-14 10:09:00,Theatre A,INS-002,cardiac bypass,False,False,Saturday,10
+TRAY-046,8,speculum,speculum,fitted,2025-01-04 19:42:00,Theatre A,INS-006,appendectomy,False,False,Saturday,19
+TRAY-042,10,speculum,speculum,fitted,2025-02-11 04:13:00,Theatre A,INS-005,hip replacement,False,False,Tuesday,4
+TRAY-004,2,suction tip,tweezer,wrong,2024-12-12 12:16:00,Theatre B,INS-004,cardiac bypass,True,False,Thursday,12
+TRAY-014,3,clamp,suction tip,misfit,2025-02-21 20:09:00,Theatre A,INS-005,cardiac bypass,True,False,Friday,20
+TRAY-048,5,dilator,dilator,fitted,2025-02-24 03:53:00,Theatre C,INS-009,c-section,False,False,Monday,3
+TRAY-032,8,suction tip,suction tip,fitted,2025-02-11 19:27:00,Theatre A,INS-007,hip replacement,False,False,Tuesday,19
+TRAY-040,3,suction tip,suction tip,fitted,2024-12-12 01:32:00,Theatre C,INS-008,c-section,False,False,Thursday,1
+TRAY-042,3,speculum,speculum,fitted,2025-02-21 16:05:00,Theatre C,INS-008,cardiac bypass,False,False,Friday,16
+TRAY-006,8,clamp,clamp,fitted,2024-12-17 21:57:00,Theatre C,INS-004,cardiac bypass,False,False,Tuesday,21
+TRAY-019,10,scalpel,scalpel,fitted,2024-12-06 16:06:00,Theatre D,INS-007,appendectomy,False,False,Friday,16
+TRAY-030,10,clamp,clamp,fitted,2025-02-13 02:49:00,Theatre A,INS-002,cardiac bypass,False,False,Thursday,2
+TRAY-012,3,suction tip,suction tip,fitted,2025-01-23 22:19:00,Theatre C,INS-010,cardiac bypass,False,False,Thursday,22
+TRAY-049,8,needle holder,dilator,misfit,2024-12-24 06:11:00,Theatre A,INS-010,hip replacement,True,False,Tuesday,6
+TRAY-007,7,tweezer,tweezer,fitted,2025-01-20 03:00:00,Theatre B,INS-008,cardiac bypass,False,False,Monday,3
+TRAY-045,7,clamp,dilator,misfit,2025-02-18 19:23:00,Theatre D,INS-005,appendectomy,True,False,Tuesday,19
+TRAY-001,4,clamp,forceps,misfit,2024-12-04 06:30:00,Theatre B,INS-004,cardiac bypass,True,False,Wednesday,6
+TRAY-035,4,forceps,forceps,fitted,2025-01-29 04:30:00,Theatre D,INS-001,appendectomy,False,False,Wednesday,4
+TRAY-011,3,tweezer,speculum,wrong,2024-12-03 14:37:00,Theatre B,INS-004,hip replacement,True,False,Tuesday,14
+TRAY-026,1,needle holder,needle holder,fitted,2025-02-19 22:27:00,Theatre D,INS-008,hip replacement,False,False,Wednesday,22
+TRAY-003,8,suction tip,suction tip,fitted,2025-02-14 23:39:00,Theatre D,INS-004,appendectomy,False,False,Friday,23
+TRAY-032,10,needle holder,needle holder,fitted,2025-01-25 00:10:00,Theatre C,INS-004,cardiac bypass,False,False,Saturday,0
+TRAY-023,8,scissors,scissors,fitted,2025-02-14 21:21:00,Theatre D,INS-003,hip replacement,False,False,Friday,21
+TRAY-047,7,needle holder,suction tip,misfit,2025-01-30 05:39:00,Theatre B,INS-005,appendectomy,True,False,Thursday,5
+TRAY-009,3,scissors,scissors,fitted,2025-02-01 03:50:00,Theatre D,INS-008,hip replacement,False,False,Saturday,3
+TRAY-016,4,tweezer,tweezer,fitted,2024-12-03 11:56:00,Theatre C,INS-006,c-section,False,False,Tuesday,11
+TRAY-012,9,suction tip,scalpel,fitted,2025-01-25 03:39:00,Theatre B,INS-002,c-section,True,False,Saturday,3
+TRAY-022,6,dilator,scalpel,misfit,2025-01-04 04:54:00,Theatre A,INS-001,cardiac bypass,True,False,Saturday,4
+TRAY-049,2,retractor,forceps,misfit,2025-02-10 01:32:00,Theatre A,INS-003,appendectomy,True,False,Monday,1
+TRAY-024,3,dilator,clamp,misfit,2025-02-02 23:55:00,Theatre A,INS-003,hip replacement,True,False,Sunday,23
+TRAY-009,2,scissors,scissors,fitted,2025-01-23 00:15:00,Theatre D,INS-006,hip replacement,False,False,Thursday,0
+TRAY-033,3,forceps,forceps,fitted,2025-01-23 11:40:00,Theatre B,INS-003,cardiac bypass,False,False,Thursday,11
+TRAY-015,3,suction tip,suction tip,fitted,2025-01-22 14:54:00,Theatre C,INS-001,cardiac bypass,False,False,Wednesday,14
+TRAY-010,1,,tweezer,empty,2024-12-11 10:20:00,Theatre D,INS-003,cardiac bypass,True,False,Wednesday,10
+TRAY-049,1,,retractor,empty,2024-12-08 20:45:00,Theatre C,INS-007,cardiac bypass,True,False,Sunday,20
+TRAY-045,9,suction tip,clamp,misfit,2025-01-14 00:52:00,Theatre C,INS-009,c-section,True,False,Tuesday,0
+TRAY-029,4,tweezer,tweezer,fitted,2025-02-18 20:28:00,Theatre C,INS-007,c-section,False,False,Tuesday,20
+TRAY-020,2,scalpel,scalpel,fitted,2025-01-19 23:46:00,Theatre B,INS-009,hip replacement,False,False,Sunday,23
+TRAY-014,2,tweezer,tweezer,fitted,2025-02-05 10:48:00,Theatre B,INS-001,appendectomy,False,False,Wednesday,10
+TRAY-035,10,clamp,clamp,fitted,2025-01-08 23:27:00,Theatre A,INS-001,hip replacement,False,False,Wednesday,23
+TRAY-017,9,needle holder,needle holder,fitted,2025-02-22 03:28:00,Theatre C,INS-010,appendectomy,False,False,Saturday,3
+TRAY-030,6,dilator,scissors,misfit,2025-02-15 07:22:00,Theatre C,INS-005,c-section,True,False,Saturday,7
+TRAY-034,4,forceps,forceps,fitted,2025-02-13 06:52:00,Theatre C,INS-008,appendectomy,False,False,Thursday,6
+TRAY-010,7,suction tip,suction tip,fitted,2024-12-08 13:56:00,Theatre B,INS-008,c-section,False,False,Sunday,13
+TRAY-029,2,needle holder,needle holder,fitted,2025-01-21 18:35:00,Theatre D,INS-005,cardiac bypass,False,False,Tuesday,18
+TRAY-041,7,speculum,speculum,fitted,2025-02-01 23:26:00,Theatre B,INS-003,c-section,False,False,Saturday,23
+TRAY-032,8,dilator,retractor,wrong,2025-02-06 03:44:00,Theatre B,INS-008,cardiac bypass,True,False,Thursday,3
+TRAY-011,9,,needle holder,empty,2024-12-16 19:54:00,Theatre D,INS-002,appendectomy,True,False,Monday,19
+TRAY-019,1,tweezer,tweezer,fitted,2025-01-17 09:23:00,Theatre C,INS-005,cardiac bypass,False,False,Friday,9
+TRAY-002,3,speculum,retractor,misfit,2024-12-07 09:56:00,Theatre C,INS-004,c-section,True,False,Saturday,9
+TRAY-032,1,forceps,forceps,fitted,2024-12-09 01:26:00,Theatre D,INS-010,hip replacement,False,False,Monday,1
+TRAY-037,8,tweezer,needle holder,misfit,2025-02-16 04:48:00,Theatre B,INS-009,cardiac bypass,True,False,Sunday,4
+TRAY-043,8,,retractor,empty,2025-01-11 02:51:00,Theatre D,INS-007,c-section,False,False,Saturday,2
+TRAY-022,9,tweezer,scalpel,wrong,2025-01-05 20:05:00,Theatre B,INS-001,hip replacement,True,False,Sunday,20
+TRAY-008,9,forceps,forceps,fitted,2025-02-18 17:36:00,Theatre A,INS-010,c-section,False,False,Tuesday,17
+TRAY-049,8,,tweezer,empty,2024-12-16 21:59:00,Theatre B,INS-001,hip replacement,True,False,Monday,21
+TRAY-016,10,speculum,speculum,fitted,2025-02-07 19:20:00,Theatre D,INS-010,appendectomy,False,False,Friday,19
+TRAY-032,1,needle holder,needle holder,fitted,2025-01-23 00:55:00,Theatre C,INS-007,hip replacement,False,False,Thursday,0
+TRAY-006,2,forceps,forceps,fitted,2025-01-06 04:11:00,Theatre C,INS-002,c-section,False,False,Monday,4
+TRAY-020,7,retractor,retractor,misfit,2025-01-11 05:01:00,Theatre A,INS-005,cardiac bypass,False,False,Saturday,5
+TRAY-007,6,retractor,retractor,fitted,2025-01-11 08:24:00,Theatre A,INS-001,c-section,False,False,Saturday,8
+TRAY-016,10,dilator,dilator,misfit,2025-02-04 16:24:00,Theatre A,INS-005,appendectomy,False,False,Tuesday,16
+TRAY-021,8,tweezer,tweezer,fitted,2025-01-31 00:26:00,Theatre B,INS-001,hip replacement,False,False,Friday,0
+TRAY-036,10,forceps,forceps,fitted,2025-02-10 20:50:00,Theatre B,INS-005,cardiac bypass,False,False,Monday,20
+TRAY-029,2,tweezer,tweezer,fitted,2024-12-19 11:34:00,Theatre B,INS-004,cardiac bypass,False,False,Thursday,11
+TRAY-036,8,scalpel,scalpel,misfit,2025-01-29 19:18:00,Theatre B,INS-001,appendectomy,False,False,Wednesday,19
+TRAY-031,5,dilator,dilator,fitted,2025-02-26 12:22:00,Theatre B,INS-010,hip replacement,False,False,Wednesday,12
+TRAY-028,4,dilator,dilator,fitted,2025-01-10 21:21:00,Theatre C,INS-008,hip replacement,False,False,Friday,21
+TRAY-016,6,needle holder,needle holder,fitted,2025-02-15 10:01:00,Theatre B,INS-001,cardiac bypass,False,False,Saturday,10
+TRAY-001,1,retractor,retractor,fitted,2025-02-28 22:31:00,Theatre D,INS-009,appendectomy,False,False,Friday,22
+TRAY-042,2,tweezer,tweezer,fitted,2025-02-24 14:43:00,Theatre A,INS-006,cardiac bypass,False,False,Monday,14
+TRAY-039,6,suction tip,suction tip,fitted,2025-02-28 00:07:00,Theatre D,INS-006,c-section,False,False,Friday,0
+TRAY-029,1,needle holder,scissors,misfit,2025-02-26 22:22:00,Theatre B,INS-002,hip replacement,True,False,Wednesday,22
+TRAY-015,4,scalpel,speculum,wrong,2025-01-05 15:57:00,Theatre B,INS-001,c-section,False,False,Sunday,15
+TRAY-041,7,,forceps,empty,2025-02-11 16:31:00,Theatre B,INS-009,c-section,True,False,Tuesday,16
+TRAY-037,10,dilator,dilator,fitted,2025-02-14 04:47:00,,INS-003,hip replacement,False,False,Friday,4
+TRAY-037,4,clamp,tweezer,misfit,2024-12-25 21:01:00,Theatre C,INS-009,cardiac bypass,True,False,Wednesday,21
+TRAY-028,1,needle holder,needle holder,fitted,2025-01-22 08:07:00,Theatre D,INS-008,hip replacement,False,False,Wednesday,8
+TRAY-034,1,scissors,scissors,fitted,2025-01-23 17:28:00,Theatre C,INS-001,cardiac bypass,False,False,Thursday,17
+TRAY-013,6,,forceps,empty,2024-12-04 23:14:00,Theatre D,INS-002,c-section,True,False,Wednesday,23
+TRAY-017,4,forceps,forceps,fitted,2025-01-13 01:52:00,Theatre C,INS-009,c-section,False,False,Monday,1
+TRAY-005,10,dilator,dilator,fitted,2024-12-13 20:28:00,Theatre A,INS-002,appendectomy,False,False,Friday,20
+TRAY-003,7,,needle holder,empty,2025-02-27 02:50:00,Theatre B,INS-001,cardiac bypass,True,False,Thursday,2
+TRAY-040,7,forceps,forceps,fitted,2024-12-08 17:03:00,Theatre C,INS-007,cardiac bypass,False,False,Sunday,17
+TRAY-007,10,suction tip,suction tip,fitted,2025-02-15 21:39:00,Theatre A,INS-008,cardiac bypass,False,False,Saturday,21
+TRAY-030,7,dilator,dilator,fitted,2025-01-13 20:43:00,Theatre A,INS-008,hip replacement,False,False,Monday,20
+TRAY-038,4,forceps,forceps,fitted,2025-02-15 22:04:00,Theatre B,INS-010,c-section,False,False,Saturday,22
+TRAY-041,9,clamp,clamp,fitted,2025-01-31 23:39:00,Theatre D,INS-003,c-section,False,False,Friday,23
+TRAY-009,1,scalpel,scalpel,fitted,2025-02-13 13:32:00,Theatre C,INS-005,c-section,False,False,Thursday,13
+TRAY-010,8,clamp,clamp,fitted,2025-01-07 11:00:00,Theatre B,INS-001,c-section,False,False,Tuesday,11
+TRAY-033,9,scalpel,scalpel,fitted,2024-12-26 06:40:00,Theatre B,INS-002,hip replacement,False,False,Thursday,6
+TRAY-013,8,speculum,speculum,fitted,2025-01-12 18:36:00,Theatre C,INS-010,hip replacement,False,False,Sunday,18
+TRAY-027,6,retractor,retractor,fitted,2024-12-06 15:14:00,Theatre A,INS-004,c-section,False,False,Friday,15
+TRAY-030,10,scissors,scissors,fitted,2025-01-12 23:24:00,Theatre B,INS-007,c-section,False,False,Sunday,23
+TRAY-001,6,scalpel,scalpel,fitted,2024-12-04 17:07:00,Theatre B,INS-005,cardiac bypass,False,False,Wednesday,17
+TRAY-013,10,needle holder,needle holder,misfit,2024-12-04 06:12:00,Theatre C,INS-003,c-section,False,False,Wednesday,6
+TRAY-017,3,scissors,needle holder,misfit,2024-12-23 06:01:00,Theatre B,INS-005,appendectomy,True,False,Monday,6
+TRAY-044,3,suction tip,suction tip,fitted,2024-12-15 10:59:00,Theatre B,INS-005,cardiac bypass,False,False,Sunday,10
+TRAY-016,6,needle holder,needle holder,fitted,2025-02-06 19:56:00,Theatre D,INS-002,appendectomy,False,False,Thursday,19
+TRAY-010,3,scissors,scissors,fitted,2025-01-18 22:23:00,Theatre C,INS-010,cardiac bypass,False,False,Saturday,22
+TRAY-041,4,clamp,scalpel,misfit,2025-02-07 09:50:00,Theatre B,INS-006,c-section,True,False,Friday,9
+TRAY-018,3,speculum,tweezer,wrong,2024-12-27 23:05:00,Theatre D,INS-010,appendectomy,True,False,Friday,23
+TRAY-025,9,needle holder,needle holder,fitted,2025-01-29 05:20:00,Theatre C,INS-009,cardiac bypass,False,False,Wednesday,5
+TRAY-046,8,speculum,speculum,fitted,2025-01-21 20:58:00,Theatre A,INS-004,c-section,False,False,Tuesday,20
+TRAY-013,8,scissors,scissors,fitted,2025-01-09 13:56:00,Theatre D,INS-010,c-section,False,False,Thursday,13
+TRAY-024,5,tweezer,tweezer,fitted,2024-12-11 09:28:00,Theatre C,INS-004,appendectomy,False,False,Wednesday,9
+TRAY-030,9,dilator,dilator,fitted,2025-01-27 14:27:00,Theatre D,INS-006,cardiac bypass,False,False,Monday,14
+TRAY-021,5,suction tip,suction tip,fitted,2025-01-26 07:16:00,Theatre A,INS-006,appendectomy,False,False,Sunday,7
+TRAY-019,9,tweezer,tweezer,fitted,2024-12-11 08:59:00,Theatre B,INS-002,appendectomy,False,False,Wednesday,8
+TRAY-005,6,scalpel,scalpel,fitted,2025-01-12 06:43:00,Theatre C,INS-005,hip replacement,False,False,Sunday,6
+TRAY-048,5,retractor,scissors,misfit,2025-02-08 08:00:00,Theatre C,INS-005,hip replacement,True,False,Saturday,8
+TRAY-026,7,scalpel,dilator,misfit,2025-01-30 20:32:00,Theatre B,INS-007,c-section,True,False,Thursday,20
+TRAY-048,4,speculum,speculum,fitted,2025-02-14 17:48:00,Theatre D,INS-008,hip replacement,False,False,Friday,17
+TRAY-006,6,scissors,scissors,fitted,2025-02-28 13:13:00,Theatre D,INS-008,appendectomy,False,False,Friday,13
+TRAY-024,3,,dilator,empty,2025-01-09 23:00:00,Theatre D,INS-006,hip replacement,True,False,Thursday,23
+TRAY-028,7,tweezer,tweezer,fitted,2025-02-14 00:36:00,Theatre A,INS-003,c-section,False,False,Friday,0
+TRAY-022,10,,dilator,empty,2025-02-12 12:24:00,Theatre B,INS-007,appendectomy,True,False,Wednesday,12
+TRAY-013,8,forceps,forceps,fitted,2025-01-27 20:57:00,Theatre C,INS-002,c-section,False,False,Monday,20
+TRAY-007,9,retractor,retractor,fitted,2025-02-27 19:31:00,Theatre A,INS-003,c-section,False,False,Thursday,19
+TRAY-005,7,clamp,clamp,fitted,2025-01-07 21:33:00,Theatre A,INS-008,appendectomy,False,False,Tuesday,21
+TRAY-024,9,scalpel,scalpel,fitted,2025-01-22 12:10:00,Theatre A,INS-003,cardiac bypass,False,False,Wednesday,12
+TRAY-031,2,scissors,suction tip,wrong,2024-12-17 06:19:00,Theatre D,INS-008,c-section,True,False,Tuesday,6
+TRAY-020,10,scissors,scissors,fitted,2025-02-26 14:17:00,Theatre B,INS-001,c-section,False,False,Wednesday,14
+TRAY-029,2,suction tip,suction tip,fitted,2025-01-01 16:21:00,Theatre D,INS-008,cardiac bypass,False,False,Wednesday,16
+TRAY-037,1,forceps,forceps,fitted,2025-01-28 11:44:00,Theatre C,INS-007,c-section,False,False,Tuesday,11
+TRAY-027,4,,retractor,empty,2025-01-25 14:24:00,Theatre B,INS-010,appendectomy,True,False,Saturday,14
+TRAY-003,4,retractor,retractor,fitted,2025-02-19 17:18:00,Theatre A,INS-004,cardiac bypass,False,False,Wednesday,17
+TRAY-027,9,retractor,forceps,wrong,2024-12-14 16:49:00,Theatre C,INS-007,cardiac bypass,True,False,Saturday,16
+TRAY-048,7,scissors,scissors,fitted,2024-12-02 08:07:00,Theatre B,INS-006,cardiac bypass,False,False,Monday,8
+TRAY-032,8,forceps,forceps,fitted,2025-02-23 07:45:00,Theatre D,INS-003,cardiac bypass,False,False,Sunday,7
+TRAY-018,3,forceps,retractor,misfit,2024-12-23 09:07:00,Theatre D,INS-003,appendectomy,True,False,Monday,9
+TRAY-001,5,retractor,retractor,fitted,2024-12-23 06:45:00,Theatre A,INS-009,c-section,False,False,Monday,6
+TRAY-029,1,tweezer,tweezer,fitted,2025-02-23 03:24:00,Theatre C,INS-008,appendectomy,False,False,Sunday,3
+TRAY-039,1,clamp,scalpel,misfit,2025-01-01 11:58:00,Theatre B,INS-004,appendectomy,True,False,Wednesday,11
+TRAY-002,1,forceps,needle holder,misfit,2024-12-29 03:51:00,Theatre B,INS-003,appendectomy,True,False,Sunday,3
+TRAY-007,6,needle holder,needle holder,fitted,2024-12-25 19:13:00,Theatre D,INS-007,appendectomy,False,False,Wednesday,19
+TRAY-015,4,forceps,forceps,fitted,2024-12-23 00:25:00,Theatre C,INS-001,cardiac bypass,False,False,Monday,0
+TRAY-014,8,scissors,scissors,fitted,2025-01-05 20:39:00,Theatre C,INS-001,appendectomy,False,False,Sunday,20
+TRAY-014,7,tweezer,clamp,,2024-12-14 22:34:00,Theatre B,INS-005,appendectomy,True,False,Saturday,22
+TRAY-041,7,retractor,retractor,fitted,2025-02-20 22:20:00,Theatre D,INS-002,hip replacement,False,False,Thursday,22
+TRAY-002,10,dilator,dilator,fitted,2025-02-04 20:47:00,Theatre B,INS-009,appendectomy,False,False,Tuesday,20
+TRAY-015,1,forceps,dilator,fitted,2025-01-09 07:47:00,Theatre D,INS-004,appendectomy,True,False,Thursday,7
+TRAY-024,8,clamp,clamp,fitted,2025-01-18 06:41:00,Theatre A,INS-004,cardiac bypass,False,False,Saturday,6
+TRAY-048,6,retractor,retractor,fitted,2025-02-21 01:33:00,Theatre D,INS-005,appendectomy,False,False,Friday,1
+TRAY-015,6,needle holder,needle holder,fitted,2025-02-08 01:58:00,Theatre B,INS-004,cardiac bypass,False,False,Saturday,1
+TRAY-034,6,retractor,retractor,fitted,2024-12-01 02:55:00,Theatre D,INS-002,c-section,False,False,Sunday,2
+TRAY-004,3,scissors,scissors,fitted,2024-12-23 18:35:00,Theatre B,INS-004,appendectomy,False,False,Monday,18
+TRAY-028,8,clamp,clamp,fitted,2024-12-26 07:27:00,Theatre B,INS-010,c-section,False,False,Thursday,7
+TRAY-020,5,dilator,dilator,fitted,2025-02-20 06:17:00,Theatre D,INS-002,hip replacement,False,False,Thursday,6
+TRAY-026,7,retractor,retractor,fitted,2025-01-24 16:39:00,Theatre D,INS-003,cardiac bypass,False,False,Friday,16
+TRAY-002,7,,suction tip,empty,2025-01-08 19:34:00,Theatre B,INS-009,c-section,True,False,Wednesday,19
+TRAY-030,5,speculum,speculum,fitted,2025-02-10 19:30:00,Theatre A,INS-006,c-section,False,False,Monday,19
+TRAY-046,8,scissors,scissors,fitted,2024-12-25 00:00:00,Theatre C,INS-008,cardiac bypass,False,False,Wednesday,0
+TRAY-027,7,needle holder,needle holder,fitted,2025-01-09 20:37:00,Theatre A,INS-007,appendectomy,False,False,Thursday,20
+TRAY-008,7,dilator,dilator,fitted,2025-01-25 08:49:00,Theatre C,INS-009,cardiac bypass,False,False,Saturday,8
+TRAY-041,6,scalpel,scalpel,fitted,2025-01-24 23:15:00,Theatre B,INS-008,appendectomy,False,False,Friday,23
+TRAY-024,1,retractor,retractor,fitted,2025-01-28 21:09:00,Theatre C,INS-004,c-section,False,False,Tuesday,21
+TRAY-001,2,forceps,forceps,fitted,2025-01-19 12:45:00,Theatre A,INS-009,c-section,False,False,Sunday,12
+TRAY-028,3,suction tip,suction tip,fitted,2025-01-08 16:34:00,Theatre D,INS-010,hip replacement,False,False,Wednesday,16
+TRAY-047,7,forceps,forceps,fitted,2025-02-12 11:52:00,Theatre B,INS-005,c-section,False,False,Wednesday,11
+TRAY-048,7,clamp,clamp,fitted,2024-12-22 15:00:00,Theatre A,INS-002,cardiac bypass,False,False,Sunday,15
+TRAY-034,7,retractor,clamp,misfit,2024-12-23 11:11:00,Theatre B,INS-004,cardiac bypass,True,False,Monday,11
+TRAY-008,8,retractor,dilator,misfit,2024-12-26 01:47:00,Theatre B,INS-004,hip replacement,False,False,Thursday,1
+TRAY-027,8,dilator,dilator,fitted,2025-02-20 05:05:00,Theatre C,INS-002,cardiac bypass,False,False,Thursday,5
+TRAY-008,5,forceps,forceps,fitted,2025-02-13 07:30:00,Theatre D,INS-002,appendectomy,False,False,Thursday,7
+TRAY-004,5,scalpel,scalpel,fitted,2024-12-06 03:13:00,Theatre A,INS-007,hip replacement,False,False,Friday,3
+TRAY-032,8,needle holder,needle holder,fitted,2025-01-13 11:43:00,Theatre C,INS-006,c-section,False,False,Monday,11
+TRAY-024,7,suction tip,suction tip,fitted,2025-01-15 10:51:00,Theatre A,INS-001,cardiac bypass,False,False,Wednesday,10
+TRAY-045,7,retractor,retractor,fitted,2024-12-16 16:17:00,Theatre B,INS-006,cardiac bypass,False,False,Monday,16
+TRAY-040,8,tweezer,tweezer,fitted,2024-12-25 00:40:00,Theatre C,INS-001,hip replacement,False,False,Wednesday,0
+TRAY-003,6,speculum,speculum,fitted,2025-02-01 12:47:00,Theatre A,INS-006,cardiac bypass,False,False,Saturday,12
+TRAY-031,2,suction tip,suction tip,fitted,2024-12-25 22:09:00,Theatre A,INS-003,cardiac bypass,False,False,Wednesday,22
+TRAY-006,5,speculum,tweezer,wrong,2024-12-22 14:07:00,Theatre D,INS-009,c-section,True,False,Sunday,14
+TRAY-011,2,forceps,forceps,fitted,2024-12-04 05:59:00,Theatre C,INS-007,hip replacement,False,False,Wednesday,5
+TRAY-015,5,forceps,speculum,wrong,2025-02-24 04:59:00,Theatre D,INS-002,hip replacement,True,False,Monday,4
+TRAY-037,10,forceps,forceps,fitted,2025-01-18 22:47:00,Theatre D,INS-009,cardiac bypass,False,False,Saturday,22
+TRAY-015,4,clamp,clamp,fitted,2024-12-12 03:05:00,Theatre C,INS-010,c-section,False,False,Thursday,3
+TRAY-048,2,dilator,dilator,fitted,2025-01-10 12:36:00,Theatre A,INS-005,appendectomy,False,False,Friday,12
+TRAY-038,9,speculum,scissors,misfit,2025-01-10 11:51:00,Theatre B,INS-009,c-section,True,False,Friday,11
+TRAY-001,9,speculum,speculum,fitted,2025-01-07 07:31:00,Theatre D,INS-003,hip replacement,False,False,Tuesday,7
+TRAY-010,1,dilator,dilator,fitted,2025-02-03 22:07:00,Theatre C,INS-010,cardiac bypass,False,False,Monday,22
+TRAY-041,4,speculum,speculum,fitted,2025-01-18 01:51:00,Theatre C,INS-003,c-section,False,False,Saturday,1
+TRAY-047,4,,scalpel,empty,2024-12-23 15:46:00,Theatre D,INS-005,c-section,False,False,Monday,15
+TRAY-036,7,needle holder,needle holder,fitted,2025-01-30 11:48:00,Theatre D,INS-007,appendectomy,False,False,Thursday,11
+TRAY-034,5,clamp,clamp,fitted,2024-12-25 22:54:00,Theatre D,INS-002,c-section,False,False,Wednesday,22
+TRAY-021,10,needle holder,scalpel,fitted,2025-01-28 20:10:00,Theatre B,INS-008,cardiac bypass,True,False,Tuesday,20
+TRAY-010,4,clamp,scissors,misfit,2025-02-22 00:23:00,Theatre A,INS-003,cardiac bypass,False,False,Saturday,0
+TRAY-028,3,scalpel,scalpel,fitted,2025-01-30 05:03:00,Theatre A,INS-009,hip replacement,False,False,Thursday,5
+TRAY-038,7,retractor,retractor,fitted,2025-01-21 07:02:00,Theatre A,INS-004,cardiac bypass,False,False,Tuesday,7
+TRAY-032,5,suction tip,dilator,wrong,2025-02-27 21:42:00,Theatre A,INS-008,cardiac bypass,True,False,Thursday,21
+TRAY-042,8,needle holder,needle holder,fitted,2024-12-15 02:07:00,Theatre D,INS-009,c-section,False,False,Sunday,2
+TRAY-002,10,speculum,dilator,wrong,2025-01-05 22:47:00,Theatre A,INS-010,c-section,True,False,Sunday,22
+TRAY-042,7,clamp,clamp,fitted,2024-12-13 10:04:00,Theatre B,INS-007,appendectomy,False,False,Friday,10
+TRAY-026,9,dilator,tweezer,misfit,2025-02-01 02:33:00,Theatre A,INS-004,appendectomy,True,False,Saturday,2
+TRAY-039,3,scalpel,scalpel,fitted,2025-01-10 03:02:00,Theatre B,INS-010,c-section,False,False,Friday,3
+TRAY-042,3,forceps,forceps,fitted,2024-12-05 02:07:00,Theatre C,INS-006,c-section,False,False,Thursday,2
+TRAY-028,1,scissors,scissors,fitted,2025-02-05 09:42:00,Theatre D,INS-003,cardiac bypass,False,False,Wednesday,9
+TRAY-045,6,,tweezer,empty,2025-01-15 19:34:00,Theatre B,INS-002,appendectomy,True,False,Wednesday,19
+TRAY-013,3,,clamp,empty,2024-12-28 04:38:00,Theatre B,INS-010,hip replacement,True,False,Saturday,4
+TRAY-047,10,suction tip,suction tip,fitted,2025-01-02 08:24:00,Theatre B,INS-007,cardiac bypass,False,False,Thursday,8
+TRAY-006,5,,suction tip,empty,2024-12-19 17:13:00,Theatre A,INS-005,c-section,True,False,Thursday,17
+TRAY-037,9,dilator,dilator,fitted,2024-12-20 10:50:00,Theatre D,INS-007,appendectomy,False,False,Friday,10
+TRAY-039,4,forceps,forceps,fitted,2025-02-07 03:43:00,Theatre D,INS-002,hip replacement,False,False,Friday,3
+TRAY-041,2,,needle holder,empty,2025-01-04 04:55:00,Theatre B,INS-005,appendectomy,True,False,Saturday,4
+TRAY-015,7,retractor,forceps,misfit,2024-12-23 16:46:00,Theatre C,INS-010,cardiac bypass,True,False,Monday,16
+TRAY-023,10,clamp,clamp,fitted,2025-02-16 03:57:00,Theatre A,INS-003,hip replacement,False,False,Sunday,3
+TRAY-049,7,retractor,retractor,fitted,2025-02-25 17:35:00,Theatre D,INS-008,c-section,False,False,Tuesday,17
+TRAY-017,1,retractor,tweezer,misfit,2024-12-19 12:36:00,Theatre C,INS-001,hip replacement,True,False,Thursday,12
+TRAY-016,10,retractor,suction tip,misfit,2025-01-26 11:51:00,Theatre D,INS-009,hip replacement,True,False,Sunday,11
+TRAY-028,9,scissors,scissors,fitted,2024-12-12 09:26:00,Theatre C,INS-002,appendectomy,False,False,Thursday,9
+TRAY-005,4,forceps,forceps,fitted,2024-12-08 02:47:00,Theatre C,INS-009,cardiac bypass,False,False,Sunday,2
+TRAY-001,7,,tweezer,empty,2024-12-18 15:31:00,Theatre A,INS-007,appendectomy,True,False,Wednesday,15
+TRAY-048,1,needle holder,suction tip,misfit,2025-01-01 23:42:00,Theatre A,INS-010,cardiac bypass,False,False,Wednesday,23
+TRAY-044,9,scissors,scissors,fitted,2025-01-16 04:32:00,Theatre C,INS-001,cardiac bypass,False,False,Thursday,4
+TRAY-035,8,suction tip,suction tip,fitted,2024-12-31 19:15:00,Theatre B,INS-008,cardiac bypass,False,False,Tuesday,19
+TRAY-040,10,,scalpel,empty,2025-02-07 16:48:00,Theatre A,INS-002,cardiac bypass,True,False,Friday,16
+TRAY-028,3,,dilator,empty,2024-12-21 01:06:00,Theatre C,INS-004,c-section,True,False,Saturday,1
+TRAY-006,5,needle holder,needle holder,fitted,2025-01-18 02:48:00,Theatre D,INS-009,appendectomy,False,False,Saturday,2
+TRAY-046,8,scissors,scissors,fitted,2024-12-25 00:00:00,Theatre C,INS-008,cardiac bypass,False,False,Wednesday,0
+TRAY-045,6,,tweezer,empty,2025-01-15 19:34:00,Theatre B,INS-002,appendectomy,True,False,Wednesday,19
+TRAY-003,2,clamp,tweezer,misfit,2024-12-03 18:48:00,Theatre C,INS-004,hip replacement,True,False,Tuesday,18
+TRAY-031,6,,tweezer,empty,2025-01-05 09:07:00,Theatre D,INS-007,hip replacement,False,False,Sunday,9
+TRAY-040,8,scissors,scissors,fitted,2024-12-13 04:48:00,Theatre A,INS-010,cardiac bypass,False,False,Friday,4
+TRAY-029,9,,scissors,empty,2024-12-06 23:50:00,Theatre C,INS-008,appendectomy,True,False,Friday,23
+TRAY-019,5,tweezer,tweezer,fitted,2025-01-26 21:07:00,Theatre C,INS-003,c-section,False,False,Sunday,21
+TRAY-049,8,needle holder,dilator,misfit,2024-12-24 06:11:00,Theatre A,INS-010,hip replacement,True,False,Tuesday,6
+TRAY-037,4,clamp,tweezer,misfit,2024-12-25 21:01:00,Theatre C,INS-009,cardiac bypass,True,False,Wednesday,21
+TRAY-022,7,scissors,scissors,fitted,2025-02-28 03:24:00,Theatre A,INS-008,c-section,False,False,Friday,3
+TRAY-048,1,retractor,retractor,fitted,2025-02-10 10:42:00,Theatre D,INS-009,cardiac bypass,False,False,Monday,10
+TRAY-029,10,suction tip,suction tip,fitted,2025-01-26 11:28:00,Theatre A,INS-006,cardiac bypass,False,False,Sunday,11
+TRAY-028,4,speculum,speculum,fitted,2025-01-06 10:35:00,Theatre B,INS-010,cardiac bypass,False,False,Monday,10
+TRAY-015,1,needle holder,needle holder,fitted,2024-12-09 06:58:00,Theatre C,INS-004,cardiac bypass,False,False,Monday,6
+TRAY-047,4,,clamp,empty,2025-02-28 23:05:00,Theatre B,INS-003,cardiac bypass,True,False,Friday,23
+TRAY-019,4,scalpel,scalpel,fitted,2025-02-08 01:47:00,Theatre C,INS-001,appendectomy,False,False,Saturday,1

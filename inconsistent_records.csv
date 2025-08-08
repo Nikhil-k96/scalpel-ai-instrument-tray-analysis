@@ -1,0 +1,18 @@
+tray_id,slot_id,instrument_name,expected_instrument_name,status,inspection_timestamp,theatre,inspector_id,procedure_type,tray_rework_required,is_inconsistent
+TRAY-027,10,, DiLatOR,fitted,2025-01-03 06:42:00,Theatre C,INS-004,hip replaCeMEnt,False,True
+TRAY-034,4,,FOrCeps,fitted,2025-01-22 15:35:00,Theatre B,INS-008,  cardIac BypASs  ,False,True
+TRAY-030,2,,nEEdlE hOldeR ,fitted,2024-12-15 12:55:00,Theatre A,INS-009,CardIaC BYpass,False,True
+TRAY-020,8,,ScalPeL  ,fitted,2024-12-17 02:58:00,Theatre C,INS-006, CArDIac BYPaSs,False,True
+TRAY-022,3,,SPEcuLum  ,fitted,2025-01-17 16:17:00,Theatre A,INS-007, appendecTomy ,False,True
+TRAY-007,2,,scalpEl  ,fitted,2025-01-26 11:48:00,Theatre C,INS-002,c-sEcTiOn,True,True
+TRAY-039,8,, diLAToR,fitted,2025-02-03 22:26:00,Theatre A,INS-006,  appendectoMy,False,True
+TRAY-013,8,,SCIsSoRs,fitted,2025-01-22 23:31:00,Theatre C,INS-001,C-SeCtiON  ,True,True
+TRAY-033,1,,sCalpEl,fitted,2024-12-17 20:11:00,Theatre A,INS-004, hip replaCemenT  ,False,True
+TRAY-044,1,, needle hOldER ,fitted,2024-12-01 05:05:00,Theatre C,INS-007,  HIp ReplacemEnt,False,True
+TRAY-016,9,,suction Tip ,fitted,2024-12-26 04:51:00,Theatre B,INS-008,appeNdeCTomy ,True,True
+TRAY-046,5,,dilaTor  ,fitted,2024-12-10 09:39:00,Theatre C,INS-009, CArdiaC byPASs,False,True
+TRAY-031,4,,  ScissORS,fitted,2025-02-17 08:58:00,Theatre C,INS-007, c-section  ,False,True
+TRAY-034,1,,suctiOn Tip,fitted,2025-02-09 02:17:00,Theatre D,INS-008,appendectOmy  ,False,True
+TRAY-003,3,,  twEEzer ,fitted,2025-01-08 02:25:00,Theatre A,INS-003,hIP REplaCeMeNt ,False,True
+TRAY-022,5,,ForCePs ,fitted,2024-12-13 00:30:00,Theatre D,INS-001,  hip repLAcement  ,False,True
+TRAY-014,9,, Scalpel ,fitted,2024-12-10 20:44:00,Theatre D,INS-007,Hip rEPLacement,False,True
